@@ -1,0 +1,56 @@
+media: assets/images
+
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    fields:
+      - name: title
+        type: string
+      - name: categories
+        type: string
+      - name: body
+        type: rich-text
+
+  - name: music
+    label: Music
+    type: collection
+    path: _music
+    operations: false
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: string
+      - name: sub_title
+        type: string
+      - name: date
+        type: date
+      - name: permalink
+        type: string
+      - name: image
+        type: string
+      - name: price_local
+        type: string
+      - name: price_foreign
+        type: string
+      - name: bandcamp
+        type: object
+        fields:
+          - name: id
+            type: number
+          - name: type
+            type: string
+          - name: name
+            type: string
+          - name: title
+            type: string
+      - name: production
+        type: text
+      - name: body
+        type: rich-text
+        options:
+          preserve:
+            - start: "{%"
+              end: "%}"
