@@ -7,4 +7,4 @@ Time: Pizzas served from 17.00, show starts 19.00.
 
 Tickets: R150 (show only)
 
-Bookings: Send a WhatsApp to Jeanine on [061 156 5386](+27611565386).
+Bookings: Send a WhatsApp to Jeannine on [061 156 5386](+27611565386).
