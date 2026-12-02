@@ -115,6 +115,8 @@ content:
         type: string
       - name: date
         type: date
+      - name: image
+        type: string
       - name: body
         type: rich-text
 

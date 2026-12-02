@@ -12,4 +12,8 @@ layout: default
     <time>{{ page.date | date: "%b %-d, %Y" }}</time>
 </p>
 
+{% if page.image != nil and page.image != "" %}
+    {% include image-resize.html path=page.image options="730x730>" %}
+{% endif %}
+
 {{ content }}
