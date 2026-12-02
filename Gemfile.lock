@@ -109,6 +109,7 @@ DEPENDENCIES
   jekyll-resize!
   jekyll-sitemap (~> 1.4)
   minima (~> 2.5)
+  rake (~> 13.0)
   webrick (~> 1.8)
 
 BUNDLED WITH
