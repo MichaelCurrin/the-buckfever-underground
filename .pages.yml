@@ -115,8 +115,9 @@ content:
         type: string
       - name: date
         type: date
-      - name: "image (optional)"
+      - name: image
         type: image
+        label: "image (optional)"
       - name: body
         type: rich-text
 
