@@ -36,16 +36,6 @@ Get in touch. Send your orders and questions about shows to Toast at <{{ site.em
         </a>
     </li>
 {%- endif -%}
-{%- if site.twitter_username -%}
-    <li>
-        <a href="https://www.twitter.com/{{ site.twitter_username| cgi_escape | escape }}">
-            <svg class="svg-icon">
-                <use xlink:href="{{ '/assets/minima-social-icons.svg#twitter' | relative_url }}"></use>
-            </svg>
-            <span>&#64;{{ site.twitter_username }}</span>
-        </a>
-    </li>
-{%- endif -%}
 </ul>
 
 {% include image-simple.html
