@@ -8,10 +8,14 @@ gem "webrick", "~> 1.8"
 # Includes jekyll-feed and jekyll-seo plugins.
 gem "minima", "~> 2.5"
 
-# Fix Netlify build error where google-protobuf cannot be installed.
-gem "rake", "~> 13.0"
-
 group :jekyll_plugins do
   gem "jekyll-sitemap", "~> 1.4"
   gem "jekyll-resize", git: "https://github.com/MichaelCurrin/jekyll-resize"
 end
+
+
+# Fix Netlify build errors.
+# Where google-protobuf cannot be installed.
+gem "rake"
+# From Ruby 3.4 this must be explicitly required for liquid to use it.
+gem "bigdecimal"
