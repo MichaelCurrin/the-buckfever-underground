@@ -1,6 +1,11 @@
 # Development
 > Notes for developers
 
+## Pipeline
+
+Netlify was stuck on Node 16.
+
+So added [.node-version](/.node-version) for newer version but then this has to be updated manually or deleted. See [Managing dependencies](https://docs.netlify.com/build/configure-builds/manage-dependencies/) in the docs.
 
 ## Image resizing
 
