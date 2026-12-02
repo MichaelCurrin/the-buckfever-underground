@@ -37,7 +37,7 @@ Stephen plays the drums, sometimes keys and has occasional brings out the percus
     description='Stephen at Riebeek-Kasteel. Photo by Rudolph Willemse.'
 %}
 
-Stephen works as a journalist and has published two books, At Any Cost (2021) and An Unmarked Grave in Brazil (2026) – read more on his website [https://stephentimm.com/](stephentimm.com).
+Stephen works as a journalist and has published two books, At Any Cost (2021) and An Unmarked Grave in Brazil (2026) – read more on his website [stephentimm.com](https://stephentimm.com/).
 
 ### Righard Kapp
 
