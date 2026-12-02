@@ -8,7 +8,7 @@ Development notes are in [docs/development.md](docs/development.md).
 
 The supported development commands are defined in [Makefile](Makefile).
 
-Content editing categories and fields are configured in [.pages.yml](.pages.yml). When editing that file, also update the section below.
+Content editing categories and fields are configured in [.pages.yml](.pages.yml). When editing that file, also update the section below. A docs reference for agents for Pages CMS can be found [here](https://pagescms.org/docs/reference/).
 
 ## Content structure
 
