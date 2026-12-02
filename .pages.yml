@@ -25,15 +25,17 @@ content:
     label: Music
     type: collection
     path: _music
-    filename: "{primary}.md"
     subfolders: true
+    filename:
+      template: "{primary}.md"
+      field: true
     fields:
       - name: title
         type: string
       - name: description
         type: string
       - name: date
-        type: date
+        type: string # date would default to today for songs
       - name: permalink
         type: string
       - name: image
@@ -81,7 +83,7 @@ content:
       - name: headline
         type: string
       - name: date
-        type: date
+        type: string # date would default to today for subitems
       - name: permalink
         type: string
       - name: author
@@ -106,15 +108,27 @@ content:
       - name: body
         type: rich-text
 
-  - name: settings_group
+  - name: settings
     label: Settings
-    type: group
-    items:
-      - name: config_yml
-        label: Jekyll config (_config.yml)
-        type: file
-        path: _config.yml
-      - name: netlify_toml
-        label: Netlify config (netlify.toml)
-        type: file
-        path: netlify.toml
+    type: file
+    path: _config.yml
+    fields:
+      - name: title
+        label: Site title
+        type: string
+      - name: description
+        label: Site description
+        type: text
+      - name: email
+        label: Contact email
+        type: string
+      - name: facebook_username
+        label: Facebook username
+        type: string
+      - name: instagram_username
+        label: Instagram username
+        type: string
+      - name: header_pages
+        label: Header navigation pages
+        type: string
+        list: true
