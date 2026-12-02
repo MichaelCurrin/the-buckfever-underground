@@ -67,7 +67,7 @@ content:
       - name: permalink
         type: string
       - name: body
-        type: rich-text
+        type: string # there are formatting issues for liquid using rich-text like escaping underscore.
 
   - name: press
     label: Press
