@@ -43,48 +43,19 @@ No shows scheduled yet. Watch this space and our social media.
 
 ## Latest releases
 
-### Voortvlugtend
+### Liewe Heiden
 
 <div align="center">
 
 {% include image-resize.html
-    path='/assets/images/albums/voortvlugtend-reduced.jpg'
-    target='https://buckfeverunderground.bandcamp.com/album/voortvlugtend'
+    path='assets/images/albums/Liewe Heiden cover.jpeg'
+    target='https://buckfeverunderground.bandcamp.com/album/liewe-heiden'
     options='500x500>'
 %}
 
 </div>
 
-Our new album, **Voortvlugtend**, is actually an old album recorded back in November 2013, but, it took us some time to get it out and ready! Better late than never, right…
-
-It features the full 5-member band line-up of that era: Gilad Hockman, Jon Savage, Righard Kapp, Toast Coetzer and Stephen Timm.
-
-You can download it from Bandcamp [here](https://buckfeverunderground.bandcamp.com/album/voortvlugtend) or email us on <info@toastcoetzer.com> if you’d like to order a CD-R copy. The album is also available on [Spotify](https://open.spotify.com/artist/64CsQDGZFx0ejzIy8VFaI9), [Apple Music](https://music.apple.com/za/artist/the-buckfever-underground/265957199), [YouTube Music](https://music.youtube.com/playlist?list=OLAK5uy_nErN4c_INcKwAfEwxtjHtrbAFoV-rRAdo), [Deezer](https://www.deezer.com/en/artist/566238) and other streaming and download services.
-
-### Satelliet
-
-Our 6-track EP, _Satelliet_, is available as a digital album and as hardcopy.
-
-Praise for Satelliet:
-
-> “‘The Buckfever Underground’ have created a work of art that may leave you feeling strong and somewhat mellow, wallowing in the calm after entertaining the demands of chaos.”
->
-> – Jodie Reid, Underground Press
-
-Read the review [here]({% link _press/satelliet/index.md %}).
-
-During lockdown in 2020, we recorded this album together without being in the same room. We sent recordings to each other and then mixed them together as full tracks. Listen to it [here]({{ satelliet_url }}).
-
-<div align="center">
-
-{% include image-resize.html
-    path="/assets/images/albums/satelliet.jpg"
-    target=satelliet_url
-    options='500x500>'
-%}
-
-</div>
-
+You can listen and download our 2026 album on bandcamp [here](https://buckfeverunderground.bandcamp.com/album/liewe-heiden).
 
 ## Recent posts
 
