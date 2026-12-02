@@ -1,10 +1,18 @@
-media: assets/images
+media:
+  # see docs/todo.md
+  input: assets/images
+  output: /assets/images
+
+settings:
+  content:
+    merge: true
 
 content:
   - name: posts
     label: Posts
     type: collection
     path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
     fields:
       - name: title
         type: string
@@ -17,23 +25,18 @@ content:
     label: Music
     type: collection
     path: _music
-    operations: false
+    filename: "{primary}.md"
+    subfolders: true
     fields:
       - name: title
         type: string
       - name: description
-        type: string
-      - name: sub_title
         type: string
       - name: date
         type: date
       - name: permalink
         type: string
       - name: image
-        type: string
-      - name: price_local
-        type: string
-      - name: price_foreign
         type: string
       - name: bandcamp
         type: object
@@ -50,7 +53,68 @@ content:
         type: text
       - name: body
         type: rich-text
-        options:
-          preserve:
-            - start: "{%"
-              end: "%}"
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: _pages
+    filename: "{primary}.md"
+    fields:
+      - name: title
+        type: string
+      - name: permalink
+        type: string
+      - name: body
+        type: rich-text
+
+  - name: press
+    label: Press
+    type: collection
+    path: _press
+    filename: "{primary}.md"
+    subfolders: true
+    view:
+      primary: title
+    fields:
+      - name: title
+        type: string
+      - name: headline
+        type: string
+      - name: date
+        type: date
+      - name: permalink
+        type: string
+      - name: author
+        type: string
+      - name: publication
+        type: string
+      - name: time
+        type: string
+      - name: body
+        type: rich-text
+
+  - name: shows
+    label: Shows
+    type: collection
+    path: _shows
+    filename: "{primary}.md"
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: body
+        type: rich-text
+
+  - name: settings_group
+    label: Settings
+    type: group
+    items:
+      - name: config_yml
+        label: Jekyll config (_config.yml)
+        type: file
+        path: _config.yml
+      - name: netlify_toml
+        label: Netlify config (netlify.toml)
+        type: file
+        path: netlify.toml
