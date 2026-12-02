@@ -1,6 +1,6 @@
 ---
 title: Die Bôrdienghuis, Wellington (with Orwellington)
-date: 2026-12-09
+date: 2026-12-12
 image: /assets/images/shows/2026/12 Dec Bordienghuis.jpeg
 ---
 - Time: Pizzas served from 17.00, show starts 19.00.
