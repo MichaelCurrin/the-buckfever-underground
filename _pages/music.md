@@ -28,11 +28,11 @@ Hear our music online through these channels:
 <ul>
 {%- for platform in page.links %}
     <li>
-        <a href="{{ platform.url }}">
+        <a href="{{ platform.url }}" target="_blank" rel="noopener">
             {% if platform.icon %}
               {%- include icon.html name=platform.icon -%}
             {% endif %}
-            {{ platform.name }}
+            {{ platform.name }} ⤤
         </a>
     </li>
 {% endfor -%}

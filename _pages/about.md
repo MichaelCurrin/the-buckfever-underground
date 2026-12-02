@@ -41,7 +41,7 @@ Stephen works as a journalist and has published two books, At Any Cost (2021) an
 
 ### Righard Kapp
 
-Righard is one of the most unconventional guitar players in South Africa. His work with The Buckfever Underground now spans two decades but he also has solo work to his name ( [Strung Like a Compound Eye](https://righard-kapp.bandcamp.com/album/strung-like-a-compound-eye-2)) and numerous collaborations with other artists. He works as designer at The Daily Maverick.
+Righard is one of the most unconventional guitar players in South Africa. His work with The Buckfever Underground now spans two decades but he also has solo work to his name ([Strung Like a Compound Eye ⤤](https://righard-kapp.bandcamp.com/album/strung-like-a-compound-eye-2){:target="_blank" rel="noopener noreferrer"}) and numerous collaborations with other artists. He works as designer at The Daily Maverick.
 
 {% include image.html image_path="/assets/images/photos/2026/Alma - Credit Tiandi van Niekerk - PB302886.jpg" description="Righard playing at The Alma Café in 2024, photo taken by Tiandi van Niekerk." %}
 
