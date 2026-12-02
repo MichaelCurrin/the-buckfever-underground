@@ -7,11 +7,11 @@ Best described as a “bilingual spoken word act driven by experimental, improvi
 The Buckfever Underground was formed in Grahamstown/Makhanda in 1998 but have been based in Cape Town since the early 2000s. Variously playing as anything from a five-piece to a duo, they have performed at festivals like Oppikoppi and Aardklop and released (about) 12 albums over the years.
 
 {% include image.html
-    image\_path="/assets/images/shows/bu city soiree gerhard house sam reinders the buckfever underground.jpg"
+    image_path="/assets/images/shows/bu city soiree gerhard house sam reinders the buckfever underground.jpg"
     description="City soiree at Gerhard's house. Photo: Sam Reinders."
 %}
 
-{% include image.html image\_path="Group photo - Photo credit Willem Mulder DSCF2215" description="2022 band photo by Willem Mulder, taken in Wellington: Stephen Timm, Toast Coetzer and Righard Kapp." %}
+{% include image.html image_path="/assets/images/photos/2026/Group photo - Photo credit Willem Mulder DSCF2215.jpg" description="2022 band photo by Willem Mulder, taken in Wellington: Stephen Timm, Toast Coetzer and Righard Kapp." %}
 
 ## Current members
 
@@ -24,7 +24,7 @@ He is a travel writer at Go / Weg travel magazines. He's also one of the co-edit
 Read more on [toastcoetzer.com](https://www.toastcoetzer.com/) or on his [Afrikaans Wikipedia page](https://af.wikipedia.org/wiki/Toast_Coetzer).
 
 {% include image.html
-    image\_path='/assets/images/photos/riebeek-kasteel - toast.jpg'
+    image_path='/assets/images/photos/riebeek-kasteel - toast.jpg'
     description='Toast at Riebeek-Kasteel. Photo by Rudolph Willemse.'
 %}
 
@@ -33,7 +33,7 @@ Read more on [toastcoetzer.com](https://www.toastcoetzer.com/) or on his [Afrika
 Stephen plays the drums, sometimes keys and has occasional brings out the percussion set of bells and shakers.
 
 {% include image.html
-    image\_path='/assets/images/photos/riebeek-kasteel - stephen.jpg'
+    image_path='/assets/images/photos/riebeek-kasteel - stephen.jpg'
     description='Stephen at Riebeek-Kasteel. Photo by Rudolph Willemse.'
 %}
 
@@ -43,7 +43,7 @@ Stephen works as a journalist and has published two books, At Any Cost (2021) an
 
 Righard is one of the most unconventional guitar players in South Africa. His work with The Buckfever Underground now spans two decades but he also has solo work to his name ( [Strung Like a Compound Eye](https://righard-kapp.bandcamp.com/album/strung-like-a-compound-eye-2)) and numerous collaborations with other artists. He works as designer at The Daily Maverick.
 
-{% include image.html image\_path="/assets/images/photos/2026/Alma%20-%20Credit%20Tiandi%20van%20Niekerk%20-%20PB302886.jpg" description="Righard playing at The Alma Café in 2024, photo taken by Tiandi van Niekerk." %}
+{% include image.html image_path="/assets/images/photos/2026/Alma - Credit Tiandi van Niekerk - PB302886.jpg" description="Righard playing at The Alma Café in 2024, photo taken by Tiandi van Niekerk." %}
 
 
 ## History
@@ -51,17 +51,17 @@ Righard is one of the most unconventional guitar players in South Africa. His wo
 The Buckfever Underground has been around since 1998 when then students [Toast Coetzer](#toast-coetzer) (vocals, lyrics) and Gilad Hockman (bass) started the band in Grahamstown. Jon Savage (keyboard) soon joined with [Stephen Timm](#stephen-timm) (drums) and Righard Kapp (guitar) joining after the band had relocated to Cape Town in the early 2000s.
 
 {% include image.html
-    image\_path="/assets/images/photos/BU by Sam Reinders small.jpg"
-    out\_link="[https://www.instagram.com/p/BjDP37clPpo/](https://www.instagram.com/p/BjDP37clPpo/)"
+    image_path="/assets/images/photos/BU by Sam Reinders small.jpg"
+    out_link="[https://www.instagram.com/p/BjDP37clPpo/](https://www.instagram.com/p/BjDP37clPpo/)"
     description="October 2011. Photo: Sam Reinders."
 %}
 
 The picture above is from just after we finished recording our Verkeerdevlei album at Teatime Studios out in Brackenfell. Pictured from the left are: Gilad Hockman (bass, ideas, The Plan), Jon Savage (keyboards, big tunes), [Toast Coetzer](#toast-coetzer) (vocals, lyrics), [Stephen Timm](#stephen-timm) (drums, electronics, keyboards) and Righard Kapp (guitar magic).
 
 {% include image.html
-    image\_path="/assets/images/photos/2018/woodstock\_bnw.jpg"
+    image_path="/assets/images/photos/2018/woodstock_bnw.jpg"
     description="2018 shoot in Woodstock. From the left: Michael, Toast and Stephen."
-    out\_link="[https://www.instagram.com/p/BkrwHy8Fqex/](https://www.instagram.com/p/BkrwHy8Fqex/)"
+    out_link="[https://www.instagram.com/p/BkrwHy8Fqex/](https://www.instagram.com/p/BkrwHy8Fqex/)"
 %}
 
 Michael Currin was in the band from 2017 to 2022 and played on the recordings "The Last Days of Beautiful" and "Satelliet".
