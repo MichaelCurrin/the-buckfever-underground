@@ -57,9 +57,10 @@ album_images_dir: /assets/images/albums/
 exclude:
   - docs/
   - hooks/
-  - README.md
+  - AGENTS.md
   - Makefile
   - netlify.toml
+  - README.md
   - sample.png
 title: The Buckfever Underground
 description: Spoken-word experimental rock band in Cape Town, South Africa.
