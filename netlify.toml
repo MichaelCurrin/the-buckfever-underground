@@ -10,4 +10,4 @@ publish = "_site"
 ignore = '[ -z "$INCOMING_HOOK_TITLE" ]'
 
 # Ignore builds for certain files and directories.
-# ignore = 'git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ":!README.md" ":!docs"'
+# ignore = 'git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ":!README.md" ":!AGENTS.md" ":!docs"' ":!.vscode"'
