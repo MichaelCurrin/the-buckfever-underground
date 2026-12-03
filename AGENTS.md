@@ -44,6 +44,7 @@ Run commands from the repository root.
 
 ## Working conventions
 
+- For Markdown ordered lists, use `1.` for every item instead of manually numbering items `1.`, `2.`, `3.`, etc.
 - Keep blog posts in `_posts/` named with hyphens, not underscores.
 - A post category such as `categories: shows` generates a page under `_site/shows/YYYY/MM/DD/`.
 - Use `_includes/image-resize.html` for explicit resized images and `_includes/image.html` for a framed image with an optional caption.

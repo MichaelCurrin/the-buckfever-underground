@@ -16,6 +16,7 @@
         // This cannot be done by directory - only by filename.
         "deploy.md": "markdown",
         "development.md": "markdown",
+        "content-editing.md": "markdown",
         "index.md": "markdown",
         "installation.md": "markdown",
         "todo.md": "markdown",
