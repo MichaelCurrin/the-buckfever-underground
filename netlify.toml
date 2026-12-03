@@ -1,3 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
-  command = "make build"
-  publish = "_site"
+command = "make build"
+publish = "_site"
+
+
+# Ignore all builds - helpful if making a lot of CMS changes and to save
+# compute. Remove this line to go back to auto deploy.
+ignore = '[ -z "$INCOMING_HOOK_TITLE" ]'
+
+# Ignore builds for certain files and directories.
+# ignore = 'git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ":!README.md" ":!docs"'
