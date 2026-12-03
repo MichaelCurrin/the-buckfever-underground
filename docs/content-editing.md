@@ -16,7 +16,7 @@ Note for analytics and SEO, we also have Google Analytics and Google Search Cons
 ## Edit or add content
 
 1. Open [Pages CMS](https://pagescms.org/) and sign in.
-1. Select the Buckfever Underground site/repository.
+1. Select the Buckfever Underground project.
 1. Open the appropriate section:
    - **Pages**: existing pages such as About, Contact, Music, Merch, Shows, and Press.
    - **Posts**: news and articles.
