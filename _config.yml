@@ -1,12 +1,56 @@
-url: https://thebuckfeverunderground.co.za
+### Site metadata ###
+
+title: The Buckfever Underground
+description: Spoken-word experimental rock band in Cape Town, South Africa.
+
+email: buckfeverunderground@gmail.com
+
+### Build settings ###
+
+url: "https://thebuckfeverunderground.co.za"
 baseurl: ""
+
 theme: minima
+
+### Social links ###
+
+facebook_username: TheBuckfeverUnderground
+instagram_username: thebuckfeverunderground
 rss: RSS
+
+### Tracking ###
+
+# GA is used for both staging and prod. The filters are set on the GA views to be restrictive on
+# those to environments' domains, so will effectively localhost and spam views.
 google_analytics: UA-87705880-3
+
+# Code to verify property on Bing Webmaster Tools.
+# For Google, auto-validation is applied in the case using https:// and you
+# have access to the GA account. Using the property setup without the protocol
+# requires setting a TXT record in DNS settings so is harder.
 bing: 75C503DB2279FEDB811A42BD43783A68
+
+### Content settings ###
+
+# Include posts, shows, etc. dated in the future.
 future: true
+
+# For readability of the repo, the top-level pages are their own directory and this allows
+# them to be used.
 include:
-  - _pages
+  - "_pages"
+
+# Navigation bar items, in required order.
+header_pages:
+  - "_pages/about.md"
+  - "_pages/shows.md"
+  - "_pages/music.md"
+  - "_pages/merch.md"
+  - "_pages/blog.md"
+  - "_pages/press.md"
+  - "_pages/contact.md"
+
+# This will create individual pages for each collection item.
 collections:
   shows:
     output: true
@@ -14,46 +58,53 @@ collections:
     output: true
   press:
     output: true
+
+# Set the layouts. Note that the Jekyll docs warn against globbing for performance reasons so these
+# have been made more explicit here for some.
 defaults:
   - scope:
-      path: _press/*
-      type: press
+      path: "_press/*"
+      type: "press"
     values:
-      layout: press-review
+      layout: "press-review"
   - scope:
-      path: _press/*/index.md
-      type: press
+      path: "_press/*/index.md"
+      type: "press"
     values:
-      layout: press-main
-  - scope:
-      path: ""
-      type: shows
-    values:
-      layout: show
-  - scope:
-      path: _music/*
-      type: music
-    values:
-      layout: track
-  - scope:
-      path: _music/*/index.md
-      type: music
-    values:
-      layout: album
+      layout: "press-main"
   - scope:
       path: ""
-      type: posts
+      type: "shows"
     values:
-      layout: post
+      layout: "show"
   - scope:
-      path: _pages
+      path: "_music/*"
+      type: "music"
     values:
-      layout: page
+      layout: "track"
+  - scope:
+      path: "_music/*/index.md"
+      type: "music"
+    values:
+      layout: "album"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: "_pages"
+    values:
+      layout: "page"
   - scope:
       path: ""
     values:
-      layout: default
+      layout: "default"
+
+# Helper to allow album images to only need to be referenced by filename, as
+# this will be prepended on album pages.
 album_images_dir: /assets/images/albums/
+
 exclude:
   - docs/
   - hooks/
@@ -62,16 +113,3 @@ exclude:
   - netlify.toml
   - README.md
   - sample.png
-title: The Buckfever Underground
-description: Spoken-word experimental rock band in Cape Town, South Africa.
-email: buckfeverunderground@gmail.com
-facebook_username: TheBuckfeverUnderground
-instagram_username: thebuckfeverunderground
-header_pages:
-  - _pages/about.md
-  - _pages/shows.md
-  - _pages/music.md
-  - _pages/merch.md
-  - _pages/blog.md
-  - _pages/press.md
-  - _pages/contact.md
