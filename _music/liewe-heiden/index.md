@@ -3,7 +3,12 @@ title: Liewe Heiden
 description: Album
 date: 2026-08-31
 permalink: /:collection/liewe-heiden
+price_local: R150 plus courier
 image: Liewe Heiden cover.jpeg
+bandcamp:
+  id: 2013979744
+  name: liewe-heiden
+  title: Liewe Heiden by THE BUCKFEVER UNDERGROUND
 production: >-
   We recorded this 11-track album during July and August 2026 at Sharp Street
   Studio in Glencairn, Cape Town, with the masterful Willem Möller behind the
