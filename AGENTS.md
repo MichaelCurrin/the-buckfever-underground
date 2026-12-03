@@ -21,6 +21,7 @@ The site content is organized into these Jekyll areas:
 | Pages | `_pages/` | Top-level site pages such as About, Shows, Music, Merch, Blog, Press, and Contact. Front matter includes `title` and optional `permalink`; filenames use `{primary}.md`. |
 | Press | `_press/` | Press coverage in subfolders. Album overview pages use `index.md`; review child pages use fields such as `headline`, `author`, `publication`, and `time`, plus rich-text `body`. |
 | Shows | `_shows/` | Individual show entries with `title`, `date`, and rich-text `body`. |
+| Editing guide | `docs/content-editing.md` | Read-only Markdown guide for editors, available in Pages CMS. |
 | Settings | `_config.yml` | Site-wide title, description, contact details, social usernames, and navigation configuration. |
 
 Media managed by Pages CMS is read from `assets/images/` and served at `/assets/images/`.
