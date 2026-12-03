@@ -3,18 +3,6 @@ layout: home
 title: The Buckfever Underground
 ---
 
-{% capture satelliet_url %}
-    {% link _music/satelliet/index.md %}
-{% endcapture %}
-
-{% capture last_days_url %}
-    {% link _music/last-days-of-beautiful/index.md %}
-{% endcapture %}
-
-{% capture voortvlugtend_url %}
-    {% link _music/voortvlugtend/index.md %}
-{% endcapture %}
-
 The Buckfever Underground is a South African spoken-word band that plays free-form improvised jazz-rock / post-rock. We perform poetry in English and Afrikaans with experimental music.
 
 > “Good band, that Buckfever Underground… not a lot of people know that.” – Richard Haslop
@@ -48,14 +36,37 @@ No shows scheduled yet. Watch this space and our social media.
 <div align="center">
 
 {% include image-resize.html
-    path='assets/images/albums/Liewe Heiden cover.jpeg'
+    path='/assets/images/albums/Liewe Heiden cover.jpeg'
     target='https://buckfeverunderground.bandcamp.com/album/liewe-heiden'
     options='500x500>'
 %}
 
 </div>
 
-You can listen and download our 2026 album on bandcamp [here](https://buckfeverunderground.bandcamp.com/album/liewe-heiden).
+{% assign liewe_heiden = site.music | where: "path", "_music/liewe-heiden/index.md" | first %}
+
+{{ liewe_heiden.production }}
+
+{{ liewe_heiden.content }}
+
+### Voortvlugtend
+
+<div align="center">
+
+{% include image-resize.html
+    path='/assets/images/albums/voortvlugtend-reduced.jpg'
+    target='https://buckfeverunderground.bandcamp.com/album/voortvlugtend'
+    options='500x500>'
+%}
+
+</div>
+
+**Voortvlugtend** is actually an old album recorded back in November 2013, but, it took us some time to get it out and ready! Better late than never, right…
+
+It features the full 5-member band line-up of that era: Gilad Hockman, Jon Savage, Righard Kapp, Toast Coetzer and Stephen Timm.
+
+You can download it from Bandcamp [here](https://buckfeverunderground.bandcamp.com/album/voortvlugtend) or email us on <info@toastcoetzer.com> if you’d like to order a CD-R copy. The album is also available on [Spotify](https://open.spotify.com/artist/64CsQDGZFx0ejzIy8VFaI9), [Apple Music](https://music.apple.com/za/artist/the-buckfever-underground/265957199), [YouTube Music](https://music.youtube.com/playlist?list=OLAK5uy_nErN4c_INcKwAfEwxtjHtrbAFoV-rRAdo), [Deezer](https://www.deezer.com/en/artist/566238) and other streaming and download services.
+
 
 ## Recent posts
 
