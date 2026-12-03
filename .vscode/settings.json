@@ -7,17 +7,18 @@
     "spellright.documentTypes": [
         "plaintext"
     ],
-
     "files.associations": {
+        // Use Liquid so frontmatter is handled.
         "*.html": "liquid",
         "*.md": "liquid",
-
+        // Explicitly set Markdown
         "README.md": "markdown",
-        // This cannot be done by directory - only by filename. A bug?
+        // This cannot be done by directory - only by filename.
         "deploy.md": "markdown",
         "development.md": "markdown",
         "index.md": "markdown",
         "installation.md": "markdown",
+        "todo.md": "markdown",
         "usage.md": "markdown",
     }
 }
