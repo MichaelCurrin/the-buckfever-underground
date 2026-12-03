@@ -125,6 +125,15 @@ content:
       - name: body
         type: rich-text
 
+  - name: content-editing
+    label: Content editing
+    type: file
+    path: docs/content-editing.md
+    fields:
+      - name: body
+        type: rich-text
+        readonly: true
+
   - name: settings
     label: Settings
     type: file
