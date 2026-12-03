@@ -38,6 +38,10 @@ content:
         type: string # date would default to today for songs
       - name: permalink
         type: string
+      - name: price_local
+        type: string
+      - name: price_foreign
+        type: string
       - name: image
         type: string
       - name: bandcamp
