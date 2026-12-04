@@ -9,16 +9,18 @@ bandcamp:
   id: 2013979744
   name: liewe-heiden
   title: Liewe Heiden by THE BUCKFEVER UNDERGROUND
-production: |-
+production: >-
   We recorded this 11-track album during July and August 2026 at Sharp Street
   Studio in Glencairn, Cape Town, with the masterful Willem Möller behind the
   desk. The album features the band as a trio: Toast Coetzer, Stephen Timm and
   Righard Kapp.
 
+
   This is very much Righard’s album in a way, with his guitar
   textures and riffs driving most songs. Special guests on the album are Ilse
   Erasmus and Inge Beckmann who added vocals and CJ Bergh who plays guitar on
   one track.
+
 
   Cover art and sleeve design: Vincent Engelbrecht. Produced by
   Willem Möller and The Buckfever Underground.

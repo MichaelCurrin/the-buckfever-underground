@@ -4,7 +4,7 @@ permalink: /about/
 ---
 Best described as a “bilingual spoken word act driven by experimental, improvisational music”, they have forged a singular path in the local scene – every show offers something new and unexpected.
 
-The Buckfever Underground was formed in Grahamstown/Makhanda in 1998 but has been based in Cape Town since the early 2000s. Playing as anything from a five-piece to a duo, they have performed at festivals like Oppikoppi and Aardklop and released many albums over the years.
+The Buckfever Underground was formed in Grahamstown/Makhanda in 1998 but has been based in Cape Town since the early 2000s. Playing as anything from a five-piece to a duo, they have performed at festivals like Oppikoppi and Aardklop and released many at least 13 albums over the years.
 
 {% include image.html
     image_path="/assets/images/shows/bu city soiree gerhard house sam reinders the buckfever underground.jpg"

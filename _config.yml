@@ -12,7 +12,9 @@ baseurl: ""
 
 theme: minima
 
-# Render each Markdown source line as a line break.
+# Render each Markdown source line as a line break, so lyrics display better.
+# However YAML fields need to have double empty line in them to preserve single
+# empty line.
 kramdown:
   hard_wrap: true
 
