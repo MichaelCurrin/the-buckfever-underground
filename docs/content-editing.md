@@ -104,4 +104,6 @@ Fill in Bandcamp info as:
    | `name`  | Final part of the album URL after `/album/`.                        | `liewe-heiden`                              |
    | `title` | Album title and artist name from the embed link text.               | `Liewe Heiden by THE BUCKFEVER UNDERGROUND` |
 
+For `production`, use a double empty line between paragraphs if you want it to be an empty line rather than just a new paragraph. This is just something specific to this field, not the rest of the site.
+
 Create song with Filename like format `01-song-title.md`. Make sure to add the track number so it is sorted correctly.
