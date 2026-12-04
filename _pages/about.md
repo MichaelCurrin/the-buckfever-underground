@@ -48,22 +48,33 @@ Righard is one of the most unconventional guitar players in South Africa. His wo
 
 ## History
 
+> Read more about us on [The Buckfever Underground](https://en.wikipedia.org/wiki/Buckfever_Underground) page on Wikipedia.
+
 The Buckfever Underground has been around since 1998 when then students [Toast Coetzer](#toast-coetzer) (vocals, lyrics) and Gilad Hockman (bass) started the band in Grahamstown. Jon Savage (keyboard) soon joined with [Stephen Timm](#stephen-timm) (drums) and Righard Kapp (guitar) joining after the band had relocated to Cape Town in the early 2000s.
 
 {% include image.html
     image_path="/assets/images/photos/BU by Sam Reinders small.jpg"
-    out_link="[https://www.instagram.com/p/BjDP37clPpo/](https://www.instagram.com/p/BjDP37clPpo/)"
     description="October 2011. Photo: Sam Reinders."
 %}
 
 The picture above is from just after we finished recording our Verkeerdevlei album at Teatime Studios out in Brackenfell. Pictured from the left are: Gilad Hockman (bass, ideas, The Plan), Jon Savage (keyboards, big tunes), [Toast Coetzer](#toast-coetzer) (vocals, lyrics), [Stephen Timm](#stephen-timm) (drums, electronics, keyboards) and Righard Kapp (guitar magic).
 
+**Michael Currin** was in the band from 2017 to 2022 and played on the recordings "The Last Days of Beautiful" and "Satelliet".
+
 {% include image.html
     image_path="/assets/images/photos/2018/woodstock_bnw.jpg"
     description="2018 shoot in Woodstock. From the left: Michael, Toast and Stephen."
-    out_link="[https://www.instagram.com/p/BkrwHy8Fqex/](https://www.instagram.com/p/BkrwHy8Fqex/)"
+    out_link="https://www.instagram.com/p/BkrwHy8Fqex/"
 %}
 
-Michael Currin was in the band from 2017 to 2022 and played on the recordings "The Last Days of Beautiful" and "Satelliet".
+<div align="center">
 
-Read more about us on [The Buckfever Underground](https://en.wikipedia.org/wiki/Buckfever_Underground) page on Wikipedia.
+{% include image-resize.html
+    path="/assets/images/photos/stellenbosch.jpg"
+    target=satelliet_url
+    options='740x740>'
+%}
+
+<p><i>Michael and Stephen at a Stellenbosch show in 2019</i></p>
+
+</div>
