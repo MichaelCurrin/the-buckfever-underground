@@ -1,8 +1,9 @@
-# Editing site content
-
-This guide is for updating the website without editing code.
+# Content editing guide
+> Understand how the site is setup and how to make changes as a non-developer
 
 ## How the website is set up
+
+### Platforms
 
 - **Pages CMS** is the editing interface. Sign in at [Pages CMS](https://pagescms.org/) using an account that has access to the site. This platform is free to use and collabators can be added.
 - **GitHub** stores the website's content and code - basically the content is stored in Markdown and HTML and rendered using Jekyll as a static site generator, there's no database (this gives us fast site performance and no risk of database hacking). When you save an edit in Pages CMS, it is saved to the site's GitHub repository. The GitHub repository is free but more for software engineers.
@@ -13,7 +14,9 @@ You do need permission to edit the site in Pages CMS. You do **not** need to sig
 
 Note for analytics and SEO, we also have Google Analytics and Google Search Console setup through Google and you can be added there.
 
-## Edit or add content
+## Overview of making content
+
+### Editing
 
 1. Open [Pages CMS](https://pagescms.org/) and sign in.
 1. Select the Buckfever Underground project.
@@ -29,14 +32,14 @@ Note for analytics and SEO, we also have Google Analytics and Google Search Cons
 1. **Save** the changes in Pages CMS.
 1. Wait a few minutes while Netlify builds and publishes the update. You can leave Pages CMS after saving.
 
-## Check that the change is live
+### Testing published changes
 
 1. After saving, wait a few minutes for the automatic publish to finish.
 1. Open [the website](https://thebuckfeverunderground.co.za/) in a new browser tab.
 1. Go to the page or section you changed. For a new post or show, check the relevant list as well as the item itself.
 1. Confirm the text, title, date, and any image look right. If you do not see the change, refresh the page and wait a little longer.
 
-If the change still is not visible after several minutes, check that it was saved in Pages CMS and contact the person who manages the website. They can check the Netlify deploy for an error.
+If the change still is **not visible** after several minutes, check that it was saved in Pages CMS and contact the person who manages the website. They can check the Netlify deploy for an error.
 
 ## Adding images
 
@@ -51,6 +54,16 @@ Email us at <{{ site.email }}>.
 ```
 
 If editing in rich-text format, switch to Source first then edit it and switch back to rich-text.
+
+## Adding shows
+
+### Adding a phone number to a show listing
+
+Format like:
+
+```markdown
+Call John on [0123456789](tel:+27123456789).
+```
 
 ## Adding music
 
