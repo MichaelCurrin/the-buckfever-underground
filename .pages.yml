@@ -154,7 +154,3 @@ content:
       - name: instagram_username
         label: Instagram username
         type: string
-      - name: header_pages
-        label: Header navigation pages
-        type: string
-        list: true
