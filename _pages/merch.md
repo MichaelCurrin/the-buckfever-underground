@@ -4,7 +4,7 @@ permalink: /merch/
 ---
 ## Order online
 
-Place your orders for CDs or clothing with Toast at <{{ site.email }}> .
+Place your orders for CDs or clothing with Toast at <{{ site.email }}>.
 
 We use Pudo or Postnet which costs between R60 and R110. We’ll send your parcel as soon as we’ve received proof of payment.
 
