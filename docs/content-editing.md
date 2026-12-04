@@ -43,7 +43,23 @@ If the change still is **not visible** after several minutes, check that it was 
 
 ## Adding images
 
-When an image field is available, use it to choose or upload the image through Pages CMS. Use an image you have permission to publish, and give it a useful filename if prompted. Images managed through Pages CMS are stored with the site and appear under its images folder.
+When an image field is available, use it to choose or upload the image through Pages CMS. You can upload a large image and it will be resized before displayed to the user, if you use the approach below.
+
+### Referencing images
+
+Reference images like this:
+
+```liquid
+{% include image-resize.html path='/assets/images/albums/Liewe Heiden cover.jpeg' %}
+```
+The part at the start `/assets/images/` is fixed, the last part depends on the specific image.
+
+By default, the image will link to the full size image. For albums, it is recommended to link to album on bandcamp. e.g.
+
+```liquid
+{% include image-resize.html path='/assets/images/albums/Liewe Heiden cover.jpeg' target='https://buckfeverunderground.bandcamp.com/album/liewe-heiden'
+%}
+```
 
 ## Referencing the site email
 
