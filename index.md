@@ -71,19 +71,7 @@ You can download it from Bandcamp [here](https://buckfeverunderground.bandcamp.c
 ## Recent posts
 
 {% assign posts = site.posts | sort: 'date' | reverse | slice: 0, 3 %}
-{% for post in posts %}
+
+{% for post in posts -%}
 - {{ post.date | date: '%F' }}: [{{ post.title }}]({{ post.url | absolute_url }})
 {% endfor %}
-
-
-<div align="center">
-
-{% include image-resize.html
-    path="/assets/images/photos/stellenbosch.jpg"
-    target=satelliet_url
-    options='740x740>'
-%}
-
-<p><i>Stellenbosch show in 2019</i></p>
-
-</div>
