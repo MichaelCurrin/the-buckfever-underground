@@ -29,7 +29,7 @@ from a discontinued advertisement selling a funeral plan
 the ring of a telephone from the late 90s
 the doorbell now disconnected to
 discourage door-to-door beggars
-<br>
+
 and you turn the page and touch your hair
 and with it the long line of women before you
 centuries ago, a couple of thousand years ago
@@ -66,9 +66,9 @@ which come to say
 shhhh
 be quiet
 shhhh
-<br>
+
 ---
-<br>
+
 terwyl ek weg is, weet dat die kos anders smaak
 dat die geselskap, indien nie heeltemal kleurloos
 ontneem is van die vuurballe wat uit jou leeubekkiemond
@@ -79,7 +79,7 @@ leë blikkies op hoekpale flenters geskiet met ’n geweer
 dat slaap bloot rus is, in plaas van ineengestrengelde droomtyd
 ondergedompel in ’n tipe vleeslike grootdoop
 van mensbloed, en tweewees, en tyd
-<br>
+
 terwyl ek weg is, neem my saam, dra my rond
 in jou broeksak, rugsak, en kar-cubbyhole
 kougom in mondhoek, Zam-Buc op lippe
@@ -98,7 +98,7 @@ en stryk dan die kreukels daarvan plat
 en laat die son opkom in jou glimlag,
 want ek is hier, wanneer ek weg is,
 is ek hier
-<br>
+
 wanneer ek terug is, kan ons soos dolfyne in die lakens baljaar
 die laaste lig saamskaar, meng met ’n vag wolk
 ’n vlak brander, ’n sandbank, wier en bamboes
@@ -112,7 +112,7 @@ van die res van die skool wat soms holderstebolder maal rondom
 hiervandaan, soms, sommer in die nag, sonder rede uit die see spring,
 en glimlag vir die sterre, en dan weer terugplas in ’n roerlose
 bad waarin die fosfor gloei
-<br>
+
 wanneer ek terug is, en die skuit omgedop bo die hoogwaterlyn lê,
 die spane veilig in die boothuis gepak, die reddingsbaadjie aan
 sy haak in die motorhuis hang, die hond gestreel is aan die wange

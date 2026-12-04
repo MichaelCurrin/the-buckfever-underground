@@ -7,9 +7,9 @@ sus die golwe my weg
 na die land waar bome ween
 waar winde veeg
 die god omgee
-<br>
+
 out of the sunshine climbs the moths of the night into the ground into the flood into the thorn trees and bracken and bush by the gravel dam the lean-to goat shed and its sisal-poled shantytown sail through the stranded koppies and deeply ploughed ridges and the riches of the veld come in speckled lichen and dark-winged buzzards and the captain leguan calls a silent tongue along the ground for the souls to follow a small light at the bottom of the winding pools the silver line snaking slaking shaking the yellow pollen the exploding cloud the nightmouth open the wind cool the moths back in.
-<br>
+
 sitting inside a happy old tired thought
 and the cars and buzzing flies
 on the wet-lipped mouth and pause
@@ -20,7 +20,7 @@ a flock of starlings grow in number
 swirl above the caravans and then
 someone leans over and says
 ‘this is the end, this is how the end comes’
-<br>
+
 now you will come around the corner
 and your smile will be alive and open
 and from your hands will come words
@@ -34,7 +34,7 @@ politics and hate
 will for a moment not be here
 there will be nothing
 just this
-<br>
+
 from inside the dying light
 from the ping of the glass
 when the shots die down
@@ -65,7 +65,7 @@ the language the speaker
 the listener the word
 spit and shine
 toe the line
-<br>
+
 we are in the prime of our nothings
 and the tin roofs of our homes are blown to the poles
 to expose our deeply set urges
@@ -77,19 +77,19 @@ for all the people here today
 clap your hands say yeah
 set your feet in the clay of the shade
 made by the sun and the oaks and the wine
-<br>
+
 what we say is not all we are
 but billboards, wings and black
 the black of the night at our backs
 as we turn around the blind corners
 see laughs, lipstick and hair
 but beware:
-<br>
+
 where the eye combs not
 the world is a knot
 a puzzle and a nail
 a nest of words and hail
-<br>
+
 what the eye smooths out
 curls up between our shoulders
 where a monster is knitted
@@ -97,7 +97,7 @@ with no gloves to hold it
 coals and smoulders
 smokes and foals
 a filly in brine
-<br>
+
 skuins uit die halfuur
 strompel ’n soldaat
 met ’n been in die mond
@@ -123,7 +123,7 @@ met die eensame gefluit
 deur die holte van die been
 skoongeblaas van murg
 witgesuig van wit
-<br>
+
 skuinsgeslaan deur die son
 en uitgedraai deur die paaie van die land
 verby die doringdraad en pale
@@ -156,7 +156,7 @@ in stadige aksie
 uitspoel op die strand
 met ’n hoedjie
 in die hand
-<br>
+
 now in the blinking lights of the communication of nothing
 and the ongoing words and the updates and the edits
 where we are all perfectly suited to ourselves
@@ -168,7 +168,7 @@ the snaps and the chirps and the likes and the glimmer
 of every day a brave new world
 every day a brand new remake of a human from a mould
 every day a slight tilt of the frame, back to straight
-<br>
+
 instead of digging until fingers bleed
 instead of open-mouth kisses in bars
 instead of a veldfire
@@ -181,7 +181,7 @@ instead of smelling the inside of a dog’s ear
 instead of holding your breath underwater
 we are here
 (on facebook)
-<br>
+
 in die hel is niemand op facebook nie
 in die hel lees niemand boeke nie
 in die hel kan niemand lees nie
@@ -194,7 +194,7 @@ in die hel ken almal jou naam
 en faal jy die een breathaliser test na die ander
 en verskyn jy voorop koerante
 wat uitbrand in jou hand
-<br>
+
 tracking up the hillsides
 where the homes huddle under
 tattered banana groves
@@ -249,9 +249,9 @@ bedrock
 the place where
 the top
 spins on the finger
-<br>
+
 an aeroplane flies over the slow warm night and the bay and the lights a broken black dance of here and not here and i sit and i think of a small house on a mountainside with a fireplace for a heart and a flock of birds of books shear down the slope cutting the time into mahem minutes and osprey seconds and wind-swallow split seconds and feathers and squeaks and the thought rushes across my face and down the lining of the inside of my shadow percolates through the broth and blood around my organs the crow’s nest of sinews and veins around my bones and leaves through a tiny hole at the back of my skull back into the small house into the fire into the chimney out into the kloof in amongst the birds in amongst the books, gone
-<br>
+
 onder die bestek van my gesig
 is my skedel ’n fossiel
 en die spore van my frons

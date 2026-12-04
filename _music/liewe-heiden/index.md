@@ -63,4 +63,3 @@ production: |-
     options=size
 %}
 </div>
-<br>

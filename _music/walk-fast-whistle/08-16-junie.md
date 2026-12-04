@@ -14,7 +14,7 @@ en honderde nog dood
 en Dr Melville Edelstein ook
 met klippe gegooi deur die skare
 ook honde, die polisie se honde
-<br>
+
 dit is te deurmekaar nou
 in 2013
 om vir seker te sê
@@ -31,7 +31,7 @@ terwyl die polisie
 gekyk het
 en iemand dit afgeneem het
 op ’n selfoon
-<br>
+
 (jy kan met bloed
 om ’n mondhoek
 nie wegkom

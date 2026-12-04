@@ -31,14 +31,14 @@ die gewelf ontglip
 ek kyk na jou
 en jy na my
 en ons bene lê die wêreld wit
-<br>
+
 ons is bokke, koedoes
 in die heelal
 saans trek die nag ons toe
 ons vou ineen en hang
 soos vlermuise
 in die wind
-<br>
+
 ons is bokke, koedoes
 in die heelal
 saans trek die nag ons toe

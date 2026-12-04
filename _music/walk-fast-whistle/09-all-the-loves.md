@@ -5,7 +5,7 @@ title: All the loves
 **I.**
 all the loves
 of the season are here, behold
-<br>
+
 we have to eat our daily mielies
 holding them by our hands
 spinning the cob under the tips
@@ -18,9 +18,9 @@ of his sweaty skin
 his tender wetsuit
 of refined wood
 lost forest, a lonely pine
-<br>
+
 ping
-<br>
+
 that’s summer
 in the microwave
 the re-heated paella
@@ -28,7 +28,7 @@ in which the mussels explode
 and litter the roof
 like assorted pets
 of skin and hide
-<br>
+
 all the loves
 of the season are here
 and they hold hands
@@ -36,7 +36,7 @@ and sit in a park
 as children
 and levitate
 as leaves
-<br>
+
 some of what will come
 will be violent and winter
 will slow down
@@ -46,7 +46,7 @@ spikes and cold water spit
 dead dog on the highway
 pigeons cordite muffin wrappers
 petrol piss skin
-<br>
+
 all the loves
 of the season are here
 and when spring comes
@@ -59,14 +59,14 @@ splits of laughter
 and palms slapping
 on a swimming pool
 and then
-<br>
+
 all the loves
 of the season shall hum
 and gather their smiles and then
 hold you up and say:
-<br>
+
 we are all the loves
-<br>
+
 
 
 **II.**
@@ -115,14 +115,14 @@ and leave their clothes on the beach
 hoist their children to their shoulders
 as they walk back to their cars
 and call their dogs
-<br>
+
 all the loves sit
 around a table without words
 moulding their food with
 their tongues into
 small enough
 balls
-<br>
+
 the loves under the tree
 on the summer lawn
 look up
@@ -131,7 +131,7 @@ swallowed alarm clock
 shatters the canopy
 and the bark into a gazillion
 dots and bytes
-<br>
+
 all the little loves are
 on the wall of the kraal
 and their small feet
@@ -143,7 +143,7 @@ into a cow to slide
 a gasping calf wrapped
 in plastic slimo-cellophane
 into the sun of life
-<br>
+
 the weary loves stop
 at the top of the hill
 and look back to where
@@ -160,7 +160,7 @@ of cassava and cashew
 nut trees and coconuts
 they pause to wipe
 the sweat from another hour
-<br>
+
 and all the loves
 gathered around the hole
 in the ground have had
@@ -180,19 +180,19 @@ the walls are lined
 with the heads and horns
 of antelope shot
 at daybreak nearby
-<br>
+
 all the loves twirl
 with the pale-winged starlings
 around the shepherd’s tree
 at the mouth of the kloof
 where a traitor was shot
 a century ago
-<br>
+
 all the loves lift stones
 and disarm scorpions
 with a quick pinch
 and eat them
-<br>
+
 all the loves are going
 to town on friday
 to buy a new shoe
@@ -201,7 +201,7 @@ of potatoes
 to a grandmother
 wearing glasses
 made in 1962
-<br>
+
 all the loves are waiting
 to catch the bus back
 with broken suitcases
@@ -212,11 +212,11 @@ are pulled up at the stove
 stirring a pot of nothing
 to eat with no-one
 at nowhere
-<br>
+
 all the loves thrill
 all the loves can tear us apart
 all the loves ride on
 all the loves rock and roll
 all the loves can live as one
-<br>
+
 all the loves

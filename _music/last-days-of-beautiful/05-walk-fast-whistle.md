@@ -39,7 +39,7 @@ and the phosphorescence
 in the water will glow
 and grow a blanket of silence
 in which you can be wrapped
-<br>
+
 sometimes though be quiet for an hour
 sit in the veld and observe
 if not ants, then birds
@@ -124,7 +124,7 @@ cry
 dance
 laugh
 cry
-<br>
+
 but you know cut all that shit
 spend money
 donate money
@@ -137,7 +137,7 @@ if it’s an office job
 remember who’s the boss
 and who’s in charge
 and that you’re the latter
-<br>
+
 swim in the sea
 or swim in a river
 or swim in a farm dam
@@ -145,7 +145,7 @@ hold your breath for a long time
 open your eyes underwater
 float on your back
 and close your eyes
-<br>
+
 listen to the sound in your ears
 the slow, dark, deathly croak
 of your brittle body’s

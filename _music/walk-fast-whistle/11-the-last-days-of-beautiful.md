@@ -43,7 +43,7 @@ and summer ceilings
 freshly painted gates
 and the rich, strong
 smell of open earth, dung, wet
-<br>
+
 I have dropped into Street View
 and I am holding your hand
 not that you could get lost
@@ -58,7 +58,7 @@ sunlight, fire, street lights
 and a re-adjusted north
 telephone pole upon telephone pole
 upon telephone pole upon
-<br>
+
 This is the last days of beautiful
 I say and you say Why don’t you then
 climb into this sand dune with me?

@@ -16,7 +16,7 @@ to slap me 14% vat
 on top of that
 for my half full basket
 of stuff to eat
-<br>
+
 yes all you need in life is a soul
 and if you lose it to a girl
 or to music or scenery
@@ -32,7 +32,7 @@ sad, wandering the afternoon
 like a headless guinea fowl
 whose number is kept
 by a sharp civet
-<br>
+
 yes all you need in life is a soul
 and i wish i could play guitar properly
 then i’ll show you how one can bleed

@@ -57,11 +57,10 @@ was lank terug niks
 net ’n straathoek
 met ’n man wat knik
 na ’n vrou in ’n kar
-<br>
+
 kan ek hierdie in jou oor fluister grassade wat blaas in die wind die omgekrulde woestyn is die witgegooide laken wat nou hier binne my verdringde skelet se erosieslote vol garingbome in twee kom skeur
-<br>
+
 kan ek hierdie deuntjie fluit met ritme wanneer jy jou byl stompkap teen my harde huid en die sagte stukke vleis om die panne water opgedam in die kaste van my oë kom leegdrink
-<br>
+
 (en mag ek saam met jou swem in diep klowe
 voordat tyd ons kom berowe)
-<br>

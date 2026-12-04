@@ -10,7 +10,7 @@ or a saturday or a monday
 like a monkey on a donkey
 with a palm frond
 as a hat, man
-<br>
+
 then the pace changes and the bass picks up
 and the bass picks bait from the mouth of the pup
 of a polar bear with a fleece for a coat
@@ -38,9 +38,9 @@ the panda’s bum on an abalone shell
 with dodo drumstick on the breath
 and the final spots of a leopard that fell
 by the feet of a gun at the soul of a man
-<br>
+
 and then
-<br>
+
 if you could still be the remaining incredible
 invincible rhyme animal
 you could go all

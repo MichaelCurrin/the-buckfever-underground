@@ -26,7 +26,7 @@ and that our tongues
 have been dissolved
 by all the silence
 all the stone
-<br>
+
 net soos die hare op my arm regopstaan
 die son en die maan, die groot verstaan
 die water uit die poel opgedrink
@@ -45,7 +45,7 @@ die kombuis is waar die mense skuil
 terwyl die winde buite huil
 (hier is die hart vandaan
 hier is die groot verstaan)
-<br>
+
 all this holding out
 all this sitting around
 at or near computers
@@ -99,7 +99,7 @@ in the polystirene cup
 in the hand of someone
 playing the restlessness blues
 on the table top of the world
-<br>
+
 ek kan jou glimlag nou volg
 deur die dik en dun van nag
 in die fyngevoel tussen
@@ -109,7 +109,7 @@ soms kerriepoeier en klei
 losgevryf word in die wind
 en die reuk van tamaties
 vir weke lank rus
-<br>
+
 nou is die telefone stil
 en jy slaap met jou ooglede
 soos motte teen die drome
@@ -119,7 +119,7 @@ en ons hande vat deur kinderjare
 en deur die lewe lei
 en kuddes beeste
 en bok
-<br>
+
 wanneer die daglig oor die berg verskyn
 is jy gereed om melk by te gooi
 en suiker, en te roer
@@ -130,7 +130,7 @@ omgespit kan word met kompos
 politiek en leiers en lyding
 om braak te laat blom
 leem te laat leef
-<br>
+
 ek hoor nou jou stem
 in die nat drup van voëlgesang
 by die rivierwilg en visdam
@@ -141,42 +141,42 @@ en die honde kyk met hartseer ore
 na die voorstoepdeur
 waar iets roer
 en die tyd stop
-<br>
+
 soms is die see net reg
 vir wit seilbootjies met wit seile
 ander kere weer bloot haai
 of dolfynskool wat maal
-<br>
+
 die berg wat ek soms klim
 verander van karakter soos ek styg
 halfpad is jy moeg
 maar bo rustig
-<br>
+
 daar is bobbejane wat
 hier naby slaap wat sê:
 daar is mense wat
 hier naby slaap
-<br>
+
 ek hou daarvan om voëls te identifiseer
 maar ek verkies
 onbekende, skugter
 grys voëls
-<br>
+
 wanneer die son sak
 beteken dit die aarde het gedraai
 soos dit moes draai
 tot môre
-<br>
+
 jy kan vliegtuie in die lug sien
 of meeue en jakkalsvoëls
 of miswolke en sterre
 of niks
-<br>
+
 met die beweeg van lug oor my gesig
 verander my kyk van kyk
 en lig die kleur van my oë
 akkedisblou na groen
-<br>
+
 die antwoord lê in ’n brief
 iewers in my deurmekaar woonstel
 as ek dit afbrand gaan alles

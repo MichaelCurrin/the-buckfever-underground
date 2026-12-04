@@ -4,7 +4,7 @@ title: All The Loves / Last Days Of Beautiful
 
 all the loves
 of the season are here, behold
-<br>
+
 we have to eat our daily mielies
 holding them by our hands
 spinning the cob under the tips
@@ -18,7 +18,7 @@ his tender wetsuit
 of refined wood
 there he is
 lost in a forest, the lonely pine
-<br>
+
 all the loves
 of the season are here
 and they hold hands
@@ -26,7 +26,7 @@ and sit in a park
 as children
 and levitate
 as leaves
-<br>
+
 some of what will come
 will be violent and winter
 will slow down
@@ -36,7 +36,7 @@ spikes and cold water spit
 and dead dog on the highway
 pigeons and cordite and muffin wrappers
 petrol and piss and skin
-<br>
+
 but all the loves
 of the season are here
 and when spring comes
@@ -49,16 +49,16 @@ splits of laughter
 and palms slapping
 on a swimming pool
 and then
-<br>
+
 all the loves
 of the season shall hum
 and gather their smiles and then
 hold you up and say:
-<br>
+
 we are all the loves
-<br>
+
 ---
-<br>
+
 the most sensible thing to do
 with all the loves is to
 write them out a hundred
@@ -96,22 +96,22 @@ no winner and no last
 just a chair on a porch
 empty but warm:
 yours
-<br>
+
 ---
-<br>
+
 all the loves swim
 and leave their clothes on the beach
 hoist their children to their shoulders
 as they walk back to their cars
 and call their dogs
-<br>
+
 all the loves sit
 around a table without words
 moulding their food with
 their tongues into
 small enough
 balls
-<br>
+
 the loves under the tree
 on the summer lawn
 look up
@@ -120,7 +120,7 @@ swallowed alarm clock
 shatters the canopy
 and the bark into a gazillion
 dots and bytes
-<br>
+
 all the little loves are
 on the wall of the kraal
 and their small feet
@@ -132,7 +132,7 @@ into a cow to slide
 a gasping calf wrapped
 in plastic slimo-cellophane
 into the sun of life
-<br>
+
 the weary loves stop
 at the top of the hill
 and look back to where
@@ -149,7 +149,7 @@ of cassava and cashew
 nut trees and coconuts
 they pause to wipe
 the sweat from another hour
-<br>
+
 and all the loves
 gathered around the hole
 in the ground have had
@@ -159,9 +159,9 @@ steamed from their suits
 and their dresses and their hats
 as they return
 a hymn to the sky
-<br>
+
 ---
-<br>
+
 all the loves slowly
 set fire to their insides, and their ideas
 the bar is a palace
@@ -169,19 +169,19 @@ the walls are lined
 with the heads and horns
 of antelope shot
 at daybreak nearby
-<br>
+
 all the loves twirl
 with the pale-winged starlings
 around the shepherd’s tree
 at the mouth of the kloof
 where a traitor was shot
 a century ago
-<br>
+
 all the loves lift stones
 they disarm scorpions
 with a quick pinch
 and eat them
-<br>
+
 all the loves are going
 to town on Friday
 to buy a new shoe
@@ -190,7 +190,7 @@ of potatoes
 to a grandmother
 wearing glasses
 made in 1962
-<br>
+
 all the loves are waiting
 to catch the bus back
 the bus back with broken suitcases
@@ -202,22 +202,22 @@ stirring a pot of something
 to eat something
 with someone
 somewhere
-<br>
+
 all the loves thrill
 all the loves can tear us apart
 all the loves ride on
 all the loves rock and roll
 all the loves can live as one
-<br>
+
 all the loves can tear us apart
 all the loves ride on
 all the loves rock and roll
 all the loves can live as one
-<br>
+
 because we are all the loves
-<br>
+
 ---
-<br>
+
 in the last days of beautiful
 we lick from one another’s
 salty eye pans from which
@@ -225,9 +225,9 @@ grassy thin trails lead to
 other parts of our faces
 where the heavier animals
 have walked before
-<br>
+
 ---
-<br>
+
 the last days of beautiful
 have galloped from far away
 and now rest by the valley’s rim
@@ -236,9 +236,9 @@ back into stretched limbs
 to watch as we lock the door
 on our most precious things
 one last time
-<br>
+
 ---
-<br>
+
 it’s really just that
 we are one another’s
 Google Earth and I can zoom in
@@ -258,7 +258,7 @@ and summer ceilings
 freshly painted gates
 and the rich, strong
 smell of open earth, and dung, wet
-<br>
+
 I have dropped into Street View
 and I am holding your hand
 not that you could get lost
@@ -277,7 +277,7 @@ upon telephone pole upon
 upon telephone pole upon
 upon telephone pole upon
 upon telephone pole upon
-<br>
+
 ‘This Is The Last Days Of Beautiful’
 I say and you say ‘Why don’t you then
 climb into this sand dune with me?’
@@ -292,9 +292,9 @@ Beautiful is laid out on the table
 and lightly dressed with something
 and then
 then we tuck in
-<br>
+
 ---
-<br>
+
 (these are the last days of beautiful, and we are in them
 but within them, we are all the loves, and that is the nice thing to know
 and to remember)
