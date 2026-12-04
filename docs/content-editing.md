@@ -38,19 +38,17 @@ Note for analytics and SEO, we also have Google Analytics and Google Search Cons
 
 If the change still is not visible after several minutes, check that it was saved in Pages CMS and contact the person who manages the website. They can check the Netlify deploy for an error.
 
-## If a change does not publish: check Netlify
-
-Netlify builds the site whenever changes are saved. If a build fails, the new content will not appear on the live website. Further changes will not go live until the build problem is fixed and a later build succeeds.
-
-1. If you have access to the site's Netlify account, open the site and check its **Deploys** or **Builds** list for the latest deploy.
-1. Look for a failed deploy and open its build log or details. The error message may point to the problem.
-1. A common cause is content that the site cannot process, for example a broken or incorrectly formatted link or image in the text.
-1. If you do not have Netlify access, ask someone who does to check the failed deploy and share the error with the person who can correct the content.
-1. After the problem is corrected, check Netlify again and confirm that a new deploy succeeds. Then check the live website.
-
 ## Adding images
 
 When an image field is available, use it to choose or upload the image through Pages CMS. Use an image you have permission to publish, and give it a useful filename if prompted. Images managed through Pages CMS are stored with the site and appear under its images folder.
+
+## Referencing the site email
+
+The contact email is stored in **Settings**. When editing a rich-text field, switch to **Source** mode and enter this reference wherever the email should appear like this:
+
+```liquid
+Email us at <{{ site.email }}>.
+```
 
 ## Adding music
 
@@ -74,11 +72,3 @@ Fill in Bandcamp info as:
    | `title` | Album title and artist name from the embed link text.               | `Liewe Heiden by THE BUCKFEVER UNDERGROUND` |
 
 Create song with Filename like format `01-song-title.md`. Make sure to add the track number so it is sorted correctly.
-
-
-<iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/album=2013979744/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://buckfeverunderground.bandcamp.com/album/liewe-heiden">Liewe Heiden by THE BUCKFEVER UNDERGROUND</a></iframe>
-
-## A few things to keep in mind
-
-- Saving publishes the change to the live website after Netlify finishes its automatic build; there is no separate publish button in this process.
-- You can make several changes in a row and save, they will just be queued up. Verify that the updated pages look as you intended and fix them up if need.
