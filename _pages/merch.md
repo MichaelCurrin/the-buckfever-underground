@@ -6,16 +6,16 @@ permalink: /merch/
 
 Place your orders for CDs or clothing with Toast at <{{ site.email }}>.
 
-We use Pudo or Postnet which costs between R60 and R110. We’ll send your parcel as soon as we’ve received proof of payment.
+We use Pudo or Postnet, which cost between R60 and R110. We’ll send your parcel as soon as we’ve received proof of payment.
 
-For overseas deliveries we use airmail, we’ll let you know what it costs (it takes a while these days, but it will get there).
+For overseas deliveries we use airmail. We’ll let you know what it costs (it takes a while these days, but it will get there).
 
 
 ## CDs and Books
 
 See albums (including covers) listed on the [Music]({% link _pages/music.md %}) page.
 
-#### IN STOCK
+### IN STOCK
 
 - [Liewe Heiden]({% link _music/liewe-heiden/index.md %}) (2026) – R150
 - [Jou Medemens Is Dood]({% link _music/jou-medemens-is-dood/index.md %}) (1999) – R50
@@ -24,10 +24,10 @@ See albums (including covers) listed on the [Music]({% link _pages/music.md %}) 
 - [Verkeerdevlei]({% link _music/verkeerdevlei/index.md %}) (2012) – R100
 - Lyric book: Last Days of Beautiful (2019) – R100
 
-#### OUT OF PRINT
+### OUT OF PRINT
 
 - [Limbs Gone Batty]({% link _music/limbs-gone-batty/index.md %}) (live, 2008)
-- [Last Days Of Beautiful]({% link _music/last-days-of-beautiful/index.md %}) (live album, 2019)
+- [Last Days of Beautiful]({% link _music/last-days-of-beautiful/index.md %}) (live album, 2019)
 - [Survival Is Personal]({% link _music/surival-is-personal/index.md %}) (demos, 2000)
 - Trying To Do Something About This Goddamn Terrible Bleak Winter (live, 2005)
 - [Walk Fast, Whistle]({% link _music/walk-fast-whistle/index.md %}) (2013)
@@ -35,7 +35,7 @@ See albums (including covers) listed on the [Music]({% link _pages/music.md %}) 
 
 ## Clothing
 
-We have made a cool T-shirt commemorating our debut album **Jou Medemens is Dood**. Our friend Anton Barnard did the cool artwork – the lyrics for “Die Volk” appears on the back, and the album cover on the front.
+We have made a cool T-shirt commemorating our debut album **Jou Medemens is Dood**. Our friend Anton Barnard did the cool artwork – the lyrics for “Die Volk” appear on the back, and the album cover on the front.
 
 Cost: R300 (excluding courier costs)
 

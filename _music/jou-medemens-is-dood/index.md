@@ -1,5 +1,5 @@
 ---
-title: Jou Medemens is Dood
+title: Jou Medemens Is Dood
 description: Album
 date: 1999-08-01
 permalink: /:collection/jou-medemens-is-dood/

@@ -58,7 +58,7 @@ See details of some of our albums below, including lyrics and pricing. To buy, s
 
 {% include image-resize.html
     path='/assets/images/albums/collage-4x4-a.png'
-    alt='Collage'
+    alt='Collage A of albums'
     options="500x500"
 %}
 
@@ -67,7 +67,7 @@ See details of some of our albums below, including lyrics and pricing. To buy, s
 
 {% include image-resize.html
     path='/assets/images/albums/collage-4x4-b.png'
-    alt='Collage'
+    alt='Collage B of albums'
     options="500x500"
 %}
 

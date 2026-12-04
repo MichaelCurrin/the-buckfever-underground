@@ -1,5 +1,5 @@
 ---
-title: All The Loves / Last Days Of Beautiful
+title: All The Loves / Last Days of Beautiful
 ---
 
 all the loves
@@ -278,7 +278,7 @@ upon telephone pole upon
 upon telephone pole upon
 upon telephone pole upon
 
-‘This Is The Last Days Of Beautiful’
+‘This Is The Last Days of Beautiful’
 I say and you say ‘Why don’t you then
 climb into this sand dune with me?’
 so I do, I shut the sand dune behind us

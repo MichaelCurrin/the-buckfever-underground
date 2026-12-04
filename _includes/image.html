@@ -11,10 +11,10 @@
 <figure class="captionedImage">
     {%- if include.out_link -%}
         <a href="{{ include.out_link }}">
-            {% include image-simple.html %}
+            {% include image-simple.html image_path=include.image_path description=include.description %}
         </a>
     {%- else -%}
-        {% include image-simple.html %}
+        {% include image-simple.html image_path=include.image_path description=include.description %}
     {%- endif -%}
     <figcaption>{{ include.description }}</figcaption>
 </figure>

@@ -2,9 +2,9 @@
 title: About
 permalink: /about/
 ---
-Best described as a “bilingual spoken word act driven by experimental, improvisational music” they have forged a singular path in the local scene – every show offers something new and unexpected.
+Best described as a “bilingual spoken word act driven by experimental, improvisational music”, they have forged a singular path in the local scene – every show offers something new and unexpected.
 
-The Buckfever Underground was formed in Grahamstown/Makhanda in 1998 but have been based in Cape Town since the early 2000s. Variously playing as anything from a five-piece to a duo, they have performed at festivals like Oppikoppi and Aardklop and released (about) 12 albums over the years.
+The Buckfever Underground was formed in Grahamstown/Makhanda in 1998 but has been based in Cape Town since the early 2000s. Playing as anything from a five-piece to a duo, they have performed at festivals like Oppikoppi and Aardklop and released many albums over the years.
 
 {% include image.html
     image_path="/assets/images/shows/bu city soiree gerhard house sam reinders the buckfever underground.jpg"
@@ -19,7 +19,7 @@ The Buckfever Underground was formed in Grahamstown/Makhanda in 1998 but have be
 
 Toast Coetzer writes and performs poetry in both English and Afrikaans.
 
-He is a travel writer at Go / Weg travel magazines. He's also one of the co-editors of the oldest (and most erratic) Afrikaans zine in the world, [Ons Klyntji](https://klyntji.com/). He co-hosts The Unhappy Hour on Bush Radio 89.5 fm every Sunday from 6-8 pm in Cape Town.
+He is a travel writer at Go / Weg travel magazines. He's also one of the co-editors of the oldest (and most erratic) Afrikaans zine in the world, [Ons Klyntji](https://klyntji.com/). He co-hosts The Unhappy Hour on Bush Radio 89.5 FM every Sunday from 6-8 pm in Cape Town.
 
 Read more on [toastcoetzer.com](https://www.toastcoetzer.com/) or on his [Afrikaans Wikipedia page](https://af.wikipedia.org/wiki/Toast_Coetzer).
 
@@ -41,7 +41,7 @@ Stephen works as a journalist and has published two books, At Any Cost (2021) an
 
 ### Righard Kapp
 
-Righard is one of the most unconventional guitar players in South Africa. His work with The Buckfever Underground now spans two decades but he also has solo work to his name ([Strung Like a Compound Eye ⤤](https://righard-kapp.bandcamp.com/album/strung-like-a-compound-eye-2){:target="_blank" rel="noopener noreferrer"}) and numerous collaborations with other artists. He works as designer at The Daily Maverick.
+Righard is one of the most unconventional guitar players in South Africa. His work with The Buckfever Underground now spans two decades but he also has solo work to his name ([Strung Like a Compound Eye ⤤](https://righard-kapp.bandcamp.com/album/strung-like-a-compound-eye-2){:target="_blank" rel="noopener noreferrer"}) and numerous collaborations with other artists. He works as a designer at The Daily Maverick.
 
 {% include image.html image_path="/assets/images/photos/2026/Alma - Credit Tiandi van Niekerk - PB302886.jpg" description="Righard playing at The Alma Café in 2024, photo taken by Tiandi van Niekerk." %}
 
@@ -72,6 +72,7 @@ The picture above is from just after we finished recording our Verkeerdevlei alb
 {% include image-resize.html
     path="/assets/images/photos/stellenbosch.jpg"
     target=satelliet_url
+    alt='Michael and Stephen at a Stellenbosch show in 2019'
     options='740x740>'
 %}
 

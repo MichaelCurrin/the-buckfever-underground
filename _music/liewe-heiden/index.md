@@ -12,7 +12,7 @@ bandcamp:
 production: |-
   We recorded this 11-track album during July and August 2026 at Sharp Street
   Studio in Glencairn, Cape Town, with the masterful Willem Möller behind the
-  desk. The album features the band as trio: Toast Coetzer, Stephen Timm and
+  desk. The album features the band as a trio: Toast Coetzer, Stephen Timm and
   Righard Kapp.
 
   This is very much Righard’s album in a way, with his guitar

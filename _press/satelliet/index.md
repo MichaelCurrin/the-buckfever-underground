@@ -4,7 +4,7 @@ date: 2021-04-16
 permalink: /:collection/satelliet/
 ---
 
-Jodie Reid gave a glowing review for latest EP album, _Satelliet_, on 16th April 2021. Read the original review [here](https://www.undergroundpress.co.za/reviews/eps/review-satelliet-the-buckfever-underground) on Underground Press.
+Jodie Reid gave a glowing review for our latest EP album, _Satelliet_, on 16th April 2021. Read the original review [here](https://www.undergroundpress.co.za/reviews/eps/review-satelliet-the-buckfever-underground) on Underground Press.
 
 _‘Asem in, asem uit’ and enter the smooth, poetic ambience created by The Buckfever Underground with their latest, spoken word and experimental EP – Satelliet._
 

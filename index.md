@@ -14,7 +14,7 @@ The Buckfever Underground is a South African spoken-word band that plays free-fo
 {% assign shows = site.shows | sort: 'date' | reverse %}
 {% assign any_shows = false %}
 
-{% for show in shows reversed %}
+{% for show in shows %}
 {% assign post_time = show.date | date: '%s' | plus: 0 %}
 {% if post_time >= unix_now %}
 **{{ show.date | date: '%F' }}: [{{ show.title }}]({{ show.url | relative_url }})**
@@ -63,7 +63,7 @@ No shows scheduled yet. Watch this space and our social media.
 
 </div>
 
-**Voortvlugtend** is actually an old album recorded back in November 2013, but, it took us some time to get it out and ready! Better late than never, right…
+**Voortvlugtend** is actually an old album recorded back in November 2013, but it took us some time to get it out and ready! Better late than never, right…
 
 It features the full 5-member band line-up of that era: Gilad Hockman, Jon Savage, Righard Kapp, Toast Coetzer and Stephen Timm.
 

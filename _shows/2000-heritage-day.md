@@ -1,5 +1,5 @@
 ---
-title: Heritage Day at St Georges Park (PE)
+title: Heritage Day at St George's Park (PE)
 date: 2000-09-01
 ---
 
