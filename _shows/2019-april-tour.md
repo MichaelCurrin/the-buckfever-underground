@@ -23,7 +23,7 @@ Find the Facebook events [here](https://www.facebook.com/tours/2034955706622729/
 
     Kaartjies: R100
 
-    Besprekings noodsaaklik: <info@toastcoetzer.com>
+    Besprekings noodsaaklik: <{{ site.email }}>
 
     This event will be held at a secret location on the Jonkershoek road. All guests will be notified of the exact location closer to the time – bookings are therefore essential. The show will be child-friendly and we encourage families to attend. Bring your own drinks and snacks.
 
@@ -72,7 +72,7 @@ Find the Facebook events [here](https://www.facebook.com/tours/2034955706622729/
 
     Start time: 7 pm
 
-    Bookings essential (you’ll be sent the exact address): <info@toastcoetzer.com>
+    Bookings essential (you’ll be sent the exact address): <{{ site.email }}>
 
 ### 16 Tue
 
@@ -135,7 +135,7 @@ Find the Facebook events [here](https://www.facebook.com/tours/2034955706622729/
 
     Kaartjies: Pretoria show tickets will be R100 at the door
 
-    Besprekings noodsaaklik: <info@toastcoetzer.com>
+    Besprekings noodsaaklik: <{{ site.email }}>
 
 ### 22 Mon (Family Day)
 

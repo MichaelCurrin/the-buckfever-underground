@@ -16,4 +16,4 @@ img {
 
 Saturday - we're performing at Codebridge in Newlands, Cape Town. See Google Maps [location](https://goo.gl/maps/PgWmCPYg7GHhQkiY8).
 
-RSVP: <info@toastcoetzer.com> .
+RSVP: <{{ site.email }}> .

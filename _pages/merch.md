@@ -5,7 +5,7 @@ permalink: /merch/
 
 ## Order online
 
-Place your orders for CDs or clothing with Toast at <info@toastcoetzer.com> .
+Place your orders for CDs or clothing with Toast at <{{ site.email }}>.
 
 We use a courier service which costs **R70 - R100** depending on where you live in South Africa. Delivery is prompt upon proof of payment.
 
