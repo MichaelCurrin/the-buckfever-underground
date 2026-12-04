@@ -44,11 +44,13 @@ When an image field is available, use it to choose or upload the image through P
 
 ## Referencing the site email
 
-The contact email is stored in **Settings**. When editing a rich-text field, switch to **Source** mode and enter this reference wherever the email should appear like this:
+The contact email is stored in **Settings**. Reference the email like this:
 
 ```liquid
 Email us at <{{ site.email }}>.
 ```
+
+If editing in rich-text format, switch to Source first then edit it and switch back to rich-text.
 
 ## Adding music
 
