@@ -39,7 +39,7 @@ Note for analytics and SEO, we also have Google Analytics and Google Search Cons
 1. Go to the page or section you changed. For a new post or show, check the relevant list as well as the item itself.
 1. Confirm the text, title, date, and any image look right. If you do not see the change, refresh the page and wait a little longer.
 
-If the change still is **not visible** after several minutes, check that it was saved in Pages CMS and contact the person who manages the website. They can check the Netlify deploy for an error.
+If the change still is **not visible** after several minutes, check that it was saved in Pages CMS and contact Mike. They can check the Netlify deploy for an error.
 
 ## Adding images
 
@@ -83,9 +83,11 @@ Call John on [012 345 6789](tel:+27123456789).
 
 ## Adding music
 
+> Editing existing albums works fine, but creating a new album is trickier so best to ask Mike.
+
 Create folder first.
 
-Create album with Filename `index.md`.
+Create album with `Filename` as `index.md`.
 
 Fill in Bandcamp info as:
 
