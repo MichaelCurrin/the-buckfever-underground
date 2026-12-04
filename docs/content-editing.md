@@ -59,10 +59,10 @@ If editing in rich-text format, switch to Source first then edit it and switch b
 
 ### Adding a phone number to a show listing
 
-Format like:
+Format like this:
 
 ```markdown
-Call John on [0123456789](tel:+27123456789).
+Call John on [012 345 6789](tel:+27123456789).
 ```
 
 ## Adding music
