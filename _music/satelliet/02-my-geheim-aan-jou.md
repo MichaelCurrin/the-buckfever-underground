@@ -2,66 +2,66 @@
 title: My Geheim Aan Jou
 ---
 
-laasnag se vuurvat, hout en rook<br>
-nog liggies onder die klere<br>
-skoongewas vir dié dag<br>
-paar goedjies agterop, hondjie ook, kloof af<br>
+laasnag se vuurvat, hout en rook
+nog liggies onder die klere
+skoongewas vir dié dag
+paar goedjies agterop, hondjie ook, kloof af
 
-by die hekke gestop, oop en weer toe<br>
-toe swepie geklap<br>
-half vet gegee, en gegalop, en geglimlag<br>
-blink wange, pangoud in die oë<br>
-in die vlakte verder ondertoe<br>
-vlerke gesprei soos ’n visarend<br>
-laag oor die gravel dam ingeswiep<br>
-net ’n baber, maar ag wat<br>
-vandag gaan ons dorp toe<br>
-en die wêreld is ons s’n<br>
-vandag gaan ons dorp toe<br>
-en die wêreld is ons s’n<br>
+by die hekke gestop, oop en weer toe
+toe swepie geklap
+half vet gegee, en gegalop, en geglimlag
+blink wange, pangoud in die oë
+in die vlakte verder ondertoe
+vlerke gesprei soos ’n visarend
+laag oor die gravel dam ingeswiep
+net ’n baber, maar ag wat
+vandag gaan ons dorp toe
+en die wêreld is ons s’n
+vandag gaan ons dorp toe
+en die wêreld is ons s’n
 
-kyk hoe spoel die blou<br>
-tussen die koppe deur soos see<br>
-en elke aalwyn omvou<br>
-my geheim aan jou<br>
+kyk hoe spoel die blou
+tussen die koppe deur soos see
+en elke aalwyn omvou
+my geheim aan jou
 
-saam hier in die stof<br>
-onder die son van ons ma’s<br>
-en ons vaders en verder<br>
-die vervreemdes en vergetes<br>
-in die tyd voor onthou<br>
-waarin ek en jy ook hier was<br>
-soos nou<br>
+saam hier in die stof
+onder die son van ons ma’s
+en ons vaders en verder
+die vervreemdes en vergetes
+in die tyd voor onthou
+waarin ek en jy ook hier was
+soos nou
 
-meerkaaie langs gate, en kraaie op patrol<br>
-die turksvye is al wat terugwaai<br>
-die gesigte in die bakkies<br>
-te stug en te nors<br>
-daar’s altyd iets vir iemand<br>
-om haastig na te jaag<br>
+meerkaaie langs gate, en kraaie op patrol
+die turksvye is al wat terugwaai
+die gesigte in die bakkies
+te stug en te nors
+daar’s altyd iets vir iemand
+om haastig na te jaag
 
-maar hier tussen ons hang woorde<br>
-lank sonder om te gaan lê<br>
-ons vat en vervorm<br>
-soos die kerf van ’n kierie<br>
-uit karee gesny in die berg<br>
-voel-voel deur die heelal<br>
-vandag en vir ewig<br>
+maar hier tussen ons hang woorde
+lank sonder om te gaan lê
+ons vat en vervorm
+soos die kerf van ’n kierie
+uit karee gesny in die berg
+voel-voel deur die heelal
+vandag en vir ewig
 
-kyk hoe spoel die blou<br>
-tussen die koppe deur soos see<br>
-en elke aalwyn omvou<br>
-My geheim aan jou<br>
+kyk hoe spoel die blou
+tussen die koppe deur soos see
+en elke aalwyn omvou
+My geheim aan jou
 
-kyk hoe spoel die blou<br>
-tussen die koppe deur soos see<br>
-en elke aalwyn omvou<br>
-my geheim aan jou<br>
+kyk hoe spoel die blou
+tussen die koppe deur soos see
+en elke aalwyn omvou
+my geheim aan jou
 
-saam hier in die stof<br>
-onder die son van ons ma’s<br>
-en ons vaders en verder<br>
-die vervreemdes en vergetes<br>
-in die tyd voor onthou<br>
-waarin ek en jy ook hier was<br>
-soos nou<br>
+saam hier in die stof
+onder die son van ons ma’s
+en ons vaders en verder
+die vervreemdes en vergetes
+in die tyd voor onthou
+waarin ek en jy ook hier was
+soos nou

@@ -18,10 +18,8 @@ Donations are welcome.
 
 ### Venue
 
-<i>
-Hoofstraat Conceptual,<br>
-Riebeek-Kasteel
-</i>
+_Hoofstraat Conceptual,_
+_Riebeek-Kasteel_
 
 For directions, see [Riebeek-Kasteel](https://www.google.com/maps/place/Riebeeck+Kasteel,+7307/@-33.3824857,18.8918112,15z/data=!4m5!3m4!1s0x1dcd21f8bdd841cb:0x2b6b665cfcbda0fc!8m2!3d-33.3852645!4d18.8997119) on Google Maps.
 

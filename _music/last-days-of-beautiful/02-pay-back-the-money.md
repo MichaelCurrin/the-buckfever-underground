@@ -2,18 +2,18 @@
 title: Pay Back The Money
 ---
 
-greetings, friends, family, fellow humans<br>
-welcome to the parliament of the people<br>
-the open-plan world, a sky with no fence all the way to Venus, the open-source transfer of common sense all around our ears and tongues and eyes and minds,<br>
-welcome to the give me a hug when I’m feeling bad place<br>
-the happy place<br>
-the place where it’s ok that if you owe your friend some money<br>
-you pay it back when you can, maybe after payday, sure, because here<br>
-we pay back the money<br>
+greetings, friends, family, fellow humans
+welcome to the parliament of the people
+the open-plan world, a sky with no fence all the way to Venus, the open-source transfer of common sense all around our ears and tongues and eyes and minds,
+welcome to the give me a hug when I’m feeling bad place
+the happy place
+the place where it’s ok that if you owe your friend some money
+you pay it back when you can, maybe after payday, sure, because here
+we pay back the money
 
-I come to you with good news tonight<br>
-because as much as our country is broken and divided and limping on last electric legs – we’re whole, we’re one piece from the Cape Flats through the tunnel all across the as yet unfracked Karoo with its starbedonnerde night skies, the waving fields of GM mielies in bloom – GM mielies that feed more of us for the waste of less land and the application of less pesticides than before, you better believe it, fistpump, GM mielies, fistpump – beyond that, beyond the Free State, Joburg’s kaleidoscope of money and mense, the bushveld’s warthog herds with their own little undiscovered curves of ivory all the way to Musina where it’s but a gate and a passport that deliver you over an imaginary line into yes – more of what we call home, more Africa, more unbroken country of our collective skulls, yes, the unbroken country of our collective skulls where we so happily pay back the money<br>
-we pay back the money<br>
+I come to you with good news tonight
+because as much as our country is broken and divided and limping on last electric legs – we’re whole, we’re one piece from the Cape Flats through the tunnel all across the as yet unfracked Karoo with its starbedonnerde night skies, the waving fields of GM mielies in bloom – GM mielies that feed more of us for the waste of less land and the application of less pesticides than before, you better believe it, fistpump, GM mielies, fistpump – beyond that, beyond the Free State, Joburg’s kaleidoscope of money and mense, the bushveld’s warthog herds with their own little undiscovered curves of ivory all the way to Musina where it’s but a gate and a passport that deliver you over an imaginary line into yes – more of what we call home, more Africa, more unbroken country of our collective skulls, yes, the unbroken country of our collective skulls where we so happily pay back the money
+we pay back the money
 
 and because of this, we’re also as united as we’re divided because we share the same blood, air, ground, GM mielies, we lean on one another, we work for one another, we love one another, we rock out to the other’s music, we dress like the other, we mother the other until the other is not other but us, and you, me, jou ma, jou pa, an oke in Japan, another in Guatamala – we’re all Nigerians as far as the aliens are concerned, we’re all French-speaking as far as they know, they think we all like soccer, that we all listen to Kurt Darren! – because we’re just here on earth, together, on a soccer ball in space, a place we love and treasure, a place where we with big smiles on our faces, proudly, pay back the money
 

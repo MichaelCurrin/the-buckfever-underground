@@ -11,13 +11,13 @@ bandcamp:
     id: 4270977251
     name: saves
     title: SAVES by BUCKFEVER UNDERGROUND
-production: >-
-    Recorded back in July 2005 at Sibebe Studios, Cape Town.<br>
-    <br>
-    Features guest musicians Rayelle Goodman (violin), Jane Breetzke (piano, backing vocals) and Andre Spies (French horn).<br>
-    <br>
-    Total running time: 48min and a few free seconds.<br>
-    <br>
+production: |-
+    Recorded back in July 2005 at Sibebe Studios, Cape Town.
+
+    Features guest musicians Rayelle Goodman (violin), Jane Breetzke (piano, backing vocals) and Andre Spies (French horn).
+
+    Total running time: 48min and a few free seconds.
+
     Vir so lank as wat voorrade hou, ship ons saam met alle nuwe bestellings 'n gratis The Buckfever Underground Saves badge. Even if you already have one.
 ---
 

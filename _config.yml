@@ -12,6 +12,10 @@ baseurl: ""
 
 theme: minima
 
+# Render each Markdown source line as a line break.
+kramdown:
+  hard_wrap: true
+
 ### Social links ###
 
 facebook_username: TheBuckfeverUnderground

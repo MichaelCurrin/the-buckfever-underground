@@ -2,19 +2,19 @@
 title: Lawrence Mandipazano
 ---
 
-ver op die berge lê sneeu<br>
-my yskas is vol<br>
-hoe moet die familie<br>
-van petroljoggie Lawrence Mandipazano<br>
-in sy tuisdorp van Nymapheni<br>
-in Zimbabwe – en Nymapheni<br>
-verskyn nêrens op ’n Google Map,<br>
-Earth of search engine – verduidelik dat<br>
-ek daarvan hou om op die berg te stap<br>
-te soek na walvisse of die beroering<br>
-van ’n skool dolfyne in Valsbaai<br>
-en dat Lawrence nou die aand<br>
-by die vulstasie in Lentegeur<br>
-deur ’n man in ’n BMW<br>
-met ’n plank<br>
-doodgeslaan is?<br>
+ver op die berge lê sneeu
+my yskas is vol
+hoe moet die familie
+van petroljoggie Lawrence Mandipazano
+in sy tuisdorp van Nymapheni
+in Zimbabwe – en Nymapheni
+verskyn nêrens op ’n Google Map,
+Earth of search engine – verduidelik dat
+ek daarvan hou om op die berg te stap
+te soek na walvisse of die beroering
+van ’n skool dolfyne in Valsbaai
+en dat Lawrence nou die aand
+by die vulstasie in Lentegeur
+deur ’n man in ’n BMW
+met ’n plank
+doodgeslaan is?

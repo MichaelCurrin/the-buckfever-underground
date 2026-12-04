@@ -13,56 +13,56 @@ Oct - Nov 2013 - this tour was a blast. Thanks to EVERY SINGLE PERSON who helped
 
 ## Show dates
 
-**25 October, Friday – Cape Town, at Jon & Janes's house - bring and braai!**<br>
+**25 October, Friday – Cape Town, at Jon & Janes's house - bring and braai!**
 SOLD OUT
 
-**26 October, Saturday – Pringle Bay, at PeriGators.**<br>
+**26 October, Saturday – Pringle Bay, at PeriGators.**
 Support: Chris Wait.
 
-**27 October, Sunday – Onrus, at Tannie Jenny’s house**<br>
+**27 October, Sunday – Onrus, at Tannie Jenny’s house**
 Met Chris Wait.
 
-**28 October, Monday – George, at Adolph van Coller’s house**<br>
+**28 October, Monday – George, at Adolph van Coller’s house**
 Support: Mavis Vermaak
 
-**29 October, Tuesday – Plettenberg Bay, at The Surf Café**<br>
+**29 October, Tuesday – Plettenberg Bay, at The Surf Café**
 Afterparty at Cindy Wilson Trollip’s house
 
-**30 October, Wednesday – Port Elizabeth, at A&A Guesthouse in Mill Park**<br>
+**30 October, Wednesday – Port Elizabeth, at A&A Guesthouse in Mill Park**
 Support: Klierkop SOLD OUT
 
 **31 October, Thursday – Grahamstown, Liezl de Kock’s house**
 
 **1 November, Friday – Cintsa, at Buccanneers Backpackers**
 
-**2 November, Saturday – Port St Johns, at Mad Hatters Backpackers**<br>
+**2 November, Saturday – Port St Johns, at Mad Hatters Backpackers**
 Support set by local singer Csana.
 
-**3 November, Sunday – Durban, at Greg Lomas's house.**<br>
+**3 November, Sunday – Durban, at Greg Lomas's house.**
 Support set: Gil and Sjaka S Septembir SOLD OUT
 
-**4 November, Monday – Johannesburg, at Glen Tyler’s house.**<br>
+**4 November, Monday – Johannesburg, at Glen Tyler’s house.**
 Support sets: Gilad Hockman SOLD OUT
 
-**5 November, Tuesday – Pretoria, at Mootgevalle (Charles Badenhorst’s house) in Die Moot.**<br>
+**5 November, Tuesday – Pretoria, at Mootgevalle (Charles Badenhorst’s house) in Die Moot.**
 Support by Phehello Mofokeng, Gil Hockman and Bittervrug. SOLD OUT
 
-**6 November, Wednesday – Vereeniging, at Stefan Burger’s house.**<br>
+**6 November, Wednesday – Vereeniging, at Stefan Burger’s house.**
 Support from Niel van Deventer (poet) SOLD OUT
 
-**7 November, Thursday – Smithfield, at Nick’s Place**<br>
+**7 November, Thursday – Smithfield, at Nick’s Place**
 Support set by local poets, and Righard Kapp
 
-**8 November, Friday – Cradock, at Victoria Manor.**<br>
+**8 November, Friday – Cradock, at Victoria Manor.**
 Support: Clinton v du Plessis.
 
-**9 November, Saturday – Prince Albert, at Gay’s Dairy.**<br>
+**9 November, Saturday – Prince Albert, at Gay’s Dairy.**
 Pete Reinders support. This is part of the Literary Fest in town. It happened by accident, but anyway... SOLD OUT
 
-**10 November, Sunday – McGregor, at Monica Haddad’s house.**<br>
+**10 November, Sunday – McGregor, at Monica Haddad’s house.**
 
-**11 November, Monday – Stellenbosch, at Willem Anker se huis.**<br>
+**11 November, Monday – Stellenbosch, at Willem Anker se huis.**
 Support: Open mic (bring your poem, bring jou storie) SOLD OUT
 
-**12 November, Tuesday – Cape Town, at Alexander Bar**<br>
+**12 November, Tuesday – Cape Town, at Alexander Bar**
 With Die Skynmaagde and Hanru Niemand. SOLD OUT

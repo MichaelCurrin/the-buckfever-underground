@@ -2,69 +2,69 @@
 title: Noname feniks
 ---
 
-die nag was donker<br>
-en die wêreld hel<br>
-en net die eensame<br>
-nat naelstringsnaar<br>
-speel die diep bas<br>
-van die bromvoël<br>
+die nag was donker
+en die wêreld hel
+en net die eensame
+nat naelstringsnaar
+speel die diep bas
+van die bromvoël
 <br>
-soos die son opkom<br>
-op die hoek van<br>
-christiaan de wet<br>
-en beyers naude<br>
-in honeydew, johannesburg<br>
-op die eerste junie<br>
+soos die son opkom
+op die hoek van
+christiaan de wet
+en beyers naude
+in honeydew, johannesburg
+op die eerste junie
 <br>
-waar iemand afkom<br>
-op die lyk van ’n pasgebore baba<br>
-’n dogtertjie<br>
-toegedraai in ’n lap<br>
-binne in ’n plastieksak<br>
-en toe<br>
-aan die brand gesteek<br>
+waar iemand afkom
+op die lyk van ’n pasgebore baba
+’n dogtertjie
+toegedraai in ’n lap
+binne in ’n plastieksak
+en toe
+aan die brand gesteek
 <br>
-die polisie gaan ondersoek instel<br>
-en die related links<br>
-op dieselfde vergete bladsy<br>
-van die city press webwerf<br>
-nou seker ge-archive<br>
-sluit in<br>
-‘baby kicked to death’<br>
-‘kzn woman appears for babies in freezer’<br>
-en<br>
-‘woman arrested for hiding birth after dog seen eating newborn’<br>
+die polisie gaan ondersoek instel
+en die related links
+op dieselfde vergete bladsy
+van die city press webwerf
+nou seker ge-archive
+sluit in
+‘baby kicked to death’
+‘kzn woman appears for babies in freezer’
+en
+‘woman arrested for hiding birth after dog seen eating newborn’
 <br>
-en die glas van ’n gebou<br>
-die rooidraai van ’n robot<br>
-die bedelhand na die wegkyk<br>
-winterson se uitgeteerde bokke<br>
-in die grys stad se verslete lande<br>
-spit gou ’n vlak graf<br>
-vir noname<br>
-noname feniks<br>
+en die glas van ’n gebou
+die rooidraai van ’n robot
+die bedelhand na die wegkyk
+winterson se uitgeteerde bokke
+in die grys stad se verslete lande
+spit gou ’n vlak graf
+vir noname
+noname feniks
 <br>
-en alles brand<br>
-jou hande en oë<br>
-die rekenaarskerm<br>
-fynhoutjies vir die vuur<br>
-kneukels om koffiebeker<br>
-die kamer die kantoor<br>
-jou mond jou keel<br>
-jou longe jou maag<br>
-leeggesuig en drooggesuig<br>
-soos karkasse<br>
-en sade<br>
-deur die skreeuende<br>
-skoppende<br>
-wind<br>
+en alles brand
+jou hande en oë
+die rekenaarskerm
+fynhoutjies vir die vuur
+kneukels om koffiebeker
+die kamer die kantoor
+jou mond jou keel
+jou longe jou maag
+leeggesuig en drooggesuig
+soos karkasse
+en sade
+deur die skreeuende
+skoppende
+wind
 <br>
-talm nou hier<br>
-by die kort, bondige<br>
-haastige berig<br>
-van die korter, bondiger<br>
-lewe<br>
-van noname<br>
-noname feniks<br>
+talm nou hier
+by die kort, bondige
+haastige berig
+van die korter, bondiger
+lewe
+van noname
+noname feniks
 <br>
-(Met André Laubscher)<br>
+(Met André Laubscher)

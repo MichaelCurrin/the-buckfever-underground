@@ -10,7 +10,7 @@ bandcamp:
     name: jou-medemens-is-dood
     title: Jou Medemens Is Dood by THE BUCKFEVER UNDERGROUND
 
-production: >-
+production: |-
     <p>The Buckfever Underground's debut album (an EP) was recorded in Grahamstown, South Africa, in June 1999.</p>
     <p>
     <p>

@@ -12,14 +12,14 @@ bandcamp:
     id: 571419824
     name: limbs-gone-batty
     title: Limbs Gone Batty by BUCKFEVER UNDERGROUND
-production: >-
-    Record company: Jaunted Haunts Press.<br>
-    <br>
-    Recorded live on 22 May 2007 at the Independent Armchair Theatre by Ian James Watson. Mixed and mastered by Stephen Timm.<br>
-    <br>
-    Total running time: 64min 57s.<br>
-    <br>
-    Limited numbered edition of 250 copies only.<br>
+production: |-
+    Record company: Jaunted Haunts Press.
+
+    Recorded live on 22 May 2007 at the Independent Armchair Theatre by Ian James Watson. Mixed and mastered by Stephen Timm.
+
+    Total running time: 64min 57s.
+
+    Limited numbered edition of 250 copies only.
 ---
 
 1. Letter To The Lonely One

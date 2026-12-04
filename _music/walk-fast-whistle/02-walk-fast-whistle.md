@@ -2,144 +2,144 @@
 title: Walk fast, whistle
 ---
 
-walk fast, whistle<br>
-cock your ears and listen<br>
-hold your line<br>
-hold your own<br>
-wind the window down<br>
-tap the beat on the wheel<br>
-look up, greet<br>
-touch a hand and feel<br>
-float a thought<br>
-to the rafters<br>
-smile at strangers<br>
-do not diet<br>
-don’t be quiet<br>
-eat tomato sauce<br>
-do not hold back a tear<br>
-drink beer<br>
-do not drink and drive<br>
-talk less about yourself<br>
-talk less<br>
-mess up, apologize<br>
-eat pie<br>
-humble pie<br>
-open your eyes<br>
-look inside your friends<br>
-and ask them how they are<br>
-take a trip round the darkest bends<br>
-together, tracking the trail<br>
-of the wandering star<br>
-to as far as the road goes<br>
-the ship would sail<br>
-the story slows<br>
-hits a sandbank<br>
-and the phosphorescence<br>
-in the water glows<br>
-and grows a blanket of silence<br>
-in which you can be wrapped<br>
-rapapapapap-rapapapap<br>
-sometimes be quiet for an hour<br>
-sit in the veld and observe<br>
-if not ants, birds<br>
-if not birds, bats<br>
-if not bats, buck<br>
-pick up pretty stones<br>
-and twisted roots<br>
-seed pods and mice skulls<br>
-carry them home<br>
-arrange them on the sill<br>
-trace their outlines<br>
-against the days of life<br>
-lemonade, cold<br>
-tea, slowly<br>
-coffee, with a rusk<br>
-write with a pen on paper<br>
-purchase pencils<br>
-postcards to distant friends<br>
-travel alone<br>
-travel far<br>
-travel to the point<br>
-where you swivel on your heel<br>
-and remember where you come from<br>
-who you are<br>
-why you came<br>
-phone your parents<br>
-phone your siblings<br>
-phone your school friends<br>
-phone your sick friends<br>
-phone your friends with children<br>
-sometimes, switch off your phone for a week<br>
-do not check email<br>
-do not use a computer<br>
-sleep for twelve hours<br>
-three days in a row<br>
-until your dreams return<br>
-read a thick book<br>
-a 1000-page book<br>
-a book with difficult words in it<br>
-a book with an open ending<br>
-Roberto Bolaño’s book<br>
-walk around the house<br>
-in your underpants<br>
-or naked<br>
-without drawing the curtains<br>
-do push-ups, run<br>
-when the wind blows strongly<br>
-lean into it<br>
-and open your arms like an albatross<br>
-burp, fart, shit<br>
-pee outside<br>
-and especially, next to highways<br>
-wipe your bum<br>
-with something other than toilet paper<br>
-buy the newspaper<br>
-even if you don’t read it<br>
-support the idea of a poem<br>
-write poems, bad or good,<br>
-hidden or shown<br>
-purchase binoculars, study birds<br>
-investigate trees<br>
-consider different types of grass<br>
-stop by a road-cutting<br>
-and look at the layers of rock<br>
-picnic, own a thermos<br>
-wrap sandwiches in foil<br>
-eat peanut butter from the jar<br>
-drop it like it’s hot<br>
-drink coca cola<br>
-when it’s hot<br>
-drool on your pillow<br>
-dance<br>
-laugh<br>
-cry<br>
-cut the shit<br>
-dislike money<br>
-donate money<br>
-spend money<br>
-earn money<br>
-look after money<br>
-but dislike money<br>
-do something you like<br>
-if it’s an office job<br>
-remember who’s the boss<br>
-and who’s in charge<br>
-and that you’re the latter<br>
-swim in the sea<br>
-or in a river<br>
-or a farm dam<br>
-hold your breath for a long time<br>
-open your eyes underwater<br>
-float on your back<br>
-close your eyes<br>
-listen to the sound in your ears<br>
-the slow, dark, deathly croak<br>
-of your brittle body’s<br>
-cooked and cracked<br>
-organs and bones<br>
-slowly paddle back<br>
-to where you can stand<br>
-look at the person<br>
-waiting there<br>
-walk over<br>
-kiss her<br>
+walk fast, whistle
+cock your ears and listen
+hold your line
+hold your own
+wind the window down
+tap the beat on the wheel
+look up, greet
+touch a hand and feel
+float a thought
+to the rafters
+smile at strangers
+do not diet
+don’t be quiet
+eat tomato sauce
+do not hold back a tear
+drink beer
+do not drink and drive
+talk less about yourself
+talk less
+mess up, apologize
+eat pie
+humble pie
+open your eyes
+look inside your friends
+and ask them how they are
+take a trip round the darkest bends
+together, tracking the trail
+of the wandering star
+to as far as the road goes
+the ship would sail
+the story slows
+hits a sandbank
+and the phosphorescence
+in the water glows
+and grows a blanket of silence
+in which you can be wrapped
+rapapapapap-rapapapap
+sometimes be quiet for an hour
+sit in the veld and observe
+if not ants, birds
+if not birds, bats
+if not bats, buck
+pick up pretty stones
+and twisted roots
+seed pods and mice skulls
+carry them home
+arrange them on the sill
+trace their outlines
+against the days of life
+lemonade, cold
+tea, slowly
+coffee, with a rusk
+write with a pen on paper
+purchase pencils
+postcards to distant friends
+travel alone
+travel far
+travel to the point
+where you swivel on your heel
+and remember where you come from
+who you are
+why you came
+phone your parents
+phone your siblings
+phone your school friends
+phone your sick friends
+phone your friends with children
+sometimes, switch off your phone for a week
+do not check email
+do not use a computer
+sleep for twelve hours
+three days in a row
+until your dreams return
+read a thick book
+a 1000-page book
+a book with difficult words in it
+a book with an open ending
+Roberto Bolaño’s book
+walk around the house
+in your underpants
+or naked
+without drawing the curtains
+do push-ups, run
+when the wind blows strongly
+lean into it
+and open your arms like an albatross
+burp, fart, shit
+pee outside
+and especially, next to highways
+wipe your bum
+with something other than toilet paper
+buy the newspaper
+even if you don’t read it
+support the idea of a poem
+write poems, bad or good,
+hidden or shown
+purchase binoculars, study birds
+investigate trees
+consider different types of grass
+stop by a road-cutting
+and look at the layers of rock
+picnic, own a thermos
+wrap sandwiches in foil
+eat peanut butter from the jar
+drop it like it’s hot
+drink coca cola
+when it’s hot
+drool on your pillow
+dance
+laugh
+cry
+cut the shit
+dislike money
+donate money
+spend money
+earn money
+look after money
+but dislike money
+do something you like
+if it’s an office job
+remember who’s the boss
+and who’s in charge
+and that you’re the latter
+swim in the sea
+or in a river
+or a farm dam
+hold your breath for a long time
+open your eyes underwater
+float on your back
+close your eyes
+listen to the sound in your ears
+the slow, dark, deathly croak
+of your brittle body’s
+cooked and cracked
+organs and bones
+slowly paddle back
+to where you can stand
+look at the person
+waiting there
+walk over
+kiss her

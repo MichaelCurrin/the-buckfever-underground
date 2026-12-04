@@ -11,7 +11,7 @@ bandcamp:
     name: survival-is-personal
     title: Survival Is Personal by The Buckfever Underground
 
-production: >-
+production: |-
     <p>The Buckfever Underground's second album/EP (unreleased demo's and works in progress)
     credits</p>
     <p>

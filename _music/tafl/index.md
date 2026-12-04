@@ -7,6 +7,6 @@ permalink: /:collection/tafl/
 image: "tafls the buckfever underground.jpg"
 price_local: R80 (incl postage in South Africa)
 price_foreign: £8 or $15 (airmail postage for elsewhere to be added, email us, we'll sort it out)
-production: >-
+production: |-
     Recorded November 2002 with Paris Lucas in Fish Hoek. Total running time: 30m59s.
 ---
