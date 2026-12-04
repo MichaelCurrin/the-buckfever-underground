@@ -13,7 +13,9 @@ layout: default
 </p>
 
 {% if page.image != nil and page.image != "" %}
-    {% include image-resize.html path=page.image options="730x730>" %}
+<div align="center">
+    {% include image-resize.html path=page.image options="600x600>" %}
+</div>
 {% endif %}
 
 {{ content }}

@@ -19,6 +19,12 @@ Email <{{ site.email }}> if you are interested in hosting The Buckfever Undergro
         <p class="post-meta">
             {{ show.date | date: "%b %-d, %Y" }}
         </p>
+        {% if show.image != nil and show.image != "" %}
+            {% assign show_url = show.url | relative_url %}
+            <div align="center">
+                {% include image-resize.html path=show.image target=show_url options="300x300>" %}
+            </div>
+        {% endif %}
         <span>
             {{ show.excerpt }}
         </span>
