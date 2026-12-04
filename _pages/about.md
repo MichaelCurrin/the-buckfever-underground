@@ -30,7 +30,7 @@ Read more on [toastcoetzer.com](https://www.toastcoetzer.com/) or on his [Afrika
 
 ### Stephen Timm
 
-Stephen plays the drums, sometimes keys and has occasional brings out the percussion set of bells and shakers.
+Stephen plays the drums, sometimes keys and occasional brings out the percussion set of bells and shakers.
 
 {% include image.html
     image_path='/assets/images/photos/riebeek-kasteel - stephen.jpg'

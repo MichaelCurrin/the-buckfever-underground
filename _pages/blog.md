@@ -13,7 +13,7 @@ permalink: /blog/
           - {{ post.categories | first | capitalize }}
         {% endif %}
       </p>
-      <p>{{ post.excerpt }}</p>
+      <span>{{ post.excerpt }}</span>
     </li>
   {% endfor %}
 </ul>

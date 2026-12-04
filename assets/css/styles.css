@@ -37,3 +37,8 @@ img {
 hr {
   margin: 15px;
 }
+
+/* Reduce list titles size. */
+li>h2 {
+  font-size: 1.3rem !important;
+}

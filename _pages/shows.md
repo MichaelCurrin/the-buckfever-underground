@@ -19,9 +19,9 @@ Email <{{ site.email }}> if you are interested in hosting The Buckfever Undergro
         <p class="post-meta">
             {{ show.date | date: "%b %-d, %Y" }}
         </p>
-        <p>
+        <span>
             {{ show.excerpt }}
-        </p>
+        </span>
     </li>
     {% endfor %}
 </ul>

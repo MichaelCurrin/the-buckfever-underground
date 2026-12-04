@@ -39,6 +39,7 @@ No shows scheduled yet. Watch this space and our social media.
     path='/assets/images/albums/Liewe Heiden cover.jpeg'
     target='https://buckfeverunderground.bandcamp.com/album/liewe-heiden'
     options='400x400>'
+    alt='Liewe Heiden cover'
 %}
 
 </div>
@@ -57,6 +58,7 @@ No shows scheduled yet. Watch this space and our social media.
     path='/assets/images/albums/voortvlugtend-reduced.jpg'
     target='https://buckfeverunderground.bandcamp.com/album/voortvlugtend'
     options='400x400>'
+    alt='voortvlugtend album cover'
 %}
 
 </div>

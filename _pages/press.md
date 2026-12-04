@@ -8,8 +8,12 @@ permalink: /press/
 
     {% for item in ordered_press %}
         <li>
-            <h2><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h2>
-            <p>{{ item.excerpt | markdownify }}</p>
+            <h2>
+                <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+            </h2>
+            <span>
+                {{ item.excerpt | markdownify }}
+            </span>
         </li>
     {% endfor %}
 </ul>
