@@ -126,7 +126,7 @@ content:
         type: rich-text
 
   - name: content-editing
-    label: Content editing
+    label: Content editing guide
     type: file
     path: docs/content-editing.md
     fields:
